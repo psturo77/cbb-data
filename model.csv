@@ -1,17 +1,17 @@
 target,type,col1,col2,col3,cap,coef,se,label
-margin,diff,Net,,,,1.0036149506317305,0.009235552283837205,"Team rating difference (points, home - away)"
-margin,home,HCA,,,,0.6886505765907422,0.046927976420713315,Home team's home-court edge (0 if neutral)
-margin,rest_diff,LastGameSerial,,,2,1.5658486647296186,0.4874702072933443,Rest days difference (capped at 2)
-margin,const,,,,,0.49490728998970857,0.17426017118985185,Intercept
-margin,diff,Miss,,,,-0.11343640041306507,0.011381887853490114,Missing regulars (value of players who sat the last game)
+margin,diff,Net,,,,1.0036149506317307,0.009235552283837205,"Team rating difference (points, home - away)"
+margin,home,HCA,,,,0.6886505765907412,0.046927976420713266,Home team's home-court edge (0 if neutral)
+margin,rest_diff,LastGameSerial,,,2,1.5658486647296186,0.4874702072933442,Rest days difference (capped at 2)
+margin,const,,,,,0.4949072899897083,0.17426017118985168,Intercept
+margin,diff,Miss,,,,-0.11343640041306491,0.011381887853490114,Missing regulars (value of players who sat the last game)
 margin,diff,MktAdj,,,,1.0,,"Market correction (team difference, from closing lines)"
 margin,home,MktHome,,,,1.0,,Market correction to home court
 margin,none,,,,,0.0,,
 margin,none,,,,,0.0,,
 margin,none,,,,,0.0,,
-total,paceadj,AdjT,AdjO,AdjD,,1.0715856033457982,0.023111559164345468,Pace-adjusted expected points
-total,avg,AdjT,,,,1.4522005730137753,0.08024872057037566,Average tempo
-total,const,,,,,-111.05109298555733,4.138429999985628,Intercept
+total,paceadj,AdjT,AdjO,AdjD,,1.0715856033457973,0.02311155916435497,Pace-adjusted expected points
+total,avg,AdjT,,,,1.4522005730137741,0.08024872057037,Average tempo
+total,const,,,,,-111.05109298555708,4.138429999984708,Intercept
 total,sum,TotAdj,,,,1.0,,"Market correction (both teams, from closing totals)"
 total,avg,TotShift,,,,1.0,,Market correction to the league-wide total
 total,none,,,,,0.0,,
@@ -27,7 +27,7 @@ stat,,,,,,1.0,,spread_model_is_efficiency
 stat,,,,,,1.0,,total_model_is_efficiency
 stat,,,,,,0.3563057900973894,,spread_adjr2_efficiency
 stat,,,,,,0.2999594319423684,,spread_adjr2_box
-stat,,,,,,0.21651249086153534,,total_adjr2_efficiency
+stat,,,,,,0.21651249086153523,,total_adjr2_efficiency
 stat,,,,,,0.19767246609314304,,total_adjr2_box
 stat,,,,,,11.201153958084706,,spread_rmse_efficiency
 stat,,,,,,11.68112226171018,,spread_rmse_box
