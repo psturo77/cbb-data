@@ -1,5 +1,6 @@
 """The board's Bets-tab math in Python (keep in step with cbb-board.html): fair line, win chances, edge, stake, timing."""
 from math import erf, sqrt
+import re
 import pandas as pd
 # ---- the board's constants (keep in step with cbb-board.html)
 W = dict(open=0.5, close=0.15, openEarly=0.15, closeEarly=0.0, tot=0.25, totEarly=0.2, openMiss=1.0)
@@ -68,10 +69,12 @@ def bets_for(g, o, sdm=11.2, sdt=16.7, books=None):
     if o.get("gone"): return []          # a line the books took down is not a bet (same as the board)
     sdm, sdt = sd_for(o, sdm, sdt)
     fm, ft, ph = fair(g, o, sdm)
-    opt, books = o.get("opt") or {}, books or []
-    bk = lambda i: books[i] if i is not None and 0 <= i < len(books) else o.get("book", "")
+    # Only prices at a named book are bets (Dec 4 2026, same as the board): the pull's per-book prices (opt), or a single-book record's
+    # own book (ESPN's DraftKings line). Never the books' middle line or an "N books" label.
+    has_opt = bool(o.get("opt")); opt, books = o.get("opt") or {}, books or []
+    bk = lambda i: (books[i] if i is not None and 0 <= i < len(books) else "") if has_opt else o.get("book", "")
     def opts(k, fb):
-        xs = opt.get(k) or ([fb] if fb and None not in fb[:2] else [])
+        xs = (opt.get(k) or []) if has_opt else ([fb] if fb and None not in fb[:2] else [])
         return [(x[0], x[1], x[2] if len(x) > 2 else None) for x in xs]
     out = []
     if fm is not None:
@@ -80,8 +83,8 @@ def bets_for(g, o, sdm=11.2, sdt=16.7, books=None):
         for L, P, i in opts("sa", [-o["sp"], o.get("spa") or o.get("spp") or -110]):
             w_, l_ = chances(-fm, -credited_line("spread", "away", L, o), sdm); out.append(dict(market="spread", side="away", line=L, price=P, book=bk(i), p=w_, ev=w_ * payout(P) - l_, cut=cred_cut("spread", "away", L, o)))
     if ph is not None:
-        for side, x, q in (("home", opt.get("mh") or ([o["mlh"], None] if o.get("mlh") is not None else None), ph),
-                           ("away", opt.get("ma") or ([o["mla"], None] if o.get("mla") is not None else None), 1 - ph)):
+        for side, x, q in (("home", opt.get("mh") if has_opt else ([o["mlh"], None] if o.get("mlh") is not None else None), ph),
+                           ("away", opt.get("ma") if has_opt else ([o["mla"], None] if o.get("mla") is not None else None), 1 - ph)):
             if x and -400 <= x[0] <= 300:
                 out.append(dict(market="ml", side=side, line=0.0, price=x[0], book=bk(x[1]), p=q, ev=q * payout(x[0]) - (1 - q)))
     if ft is not None:
@@ -89,6 +92,7 @@ def bets_for(g, o, sdm=11.2, sdt=16.7, books=None):
             w_, l_ = chances(ft, credited_line("total", "over", L, o), sdt); out.append(dict(market="total", side="over", line=L, price=P, book=bk(i), p=w_, ev=w_ * payout(P) - l_, cut=cred_cut("total", "over", L, o)))
         for L, P, i in opts("un", [o.get("tot"), o.get("up") or -110]):
             w_, l_ = chances(-ft, -credited_line("total", "under", L, o), sdt); out.append(dict(market="total", side="under", line=L, price=P, book=bk(i), p=w_, ev=w_ * payout(P) - l_, cut=cred_cut("total", "under", L, o)))
+    out = [b for b in out if b["book"] and not re.fullmatch(r"\d+ books", str(b["book"]))]
     for b in out:
         b["units"] = (TOT_STAKE if b["market"] == "total" else 1.0) * max(0.0, min(12 * KELLY, 100 * KELLY * b["ev"] / payout(b["price"])))
         if o.get("anchor"):        # a book 1+ pt better for you than Pinnacle

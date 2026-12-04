@@ -43,9 +43,9 @@ price = lambda p: f"+{int(p)}" if p > 0 else f"−{abs(int(p))}"
 
 def rec(gid):                      # same rule as the board's oddsRec()
     u, e = ug.get(gid), espn.get(gid)
-    # line no longer offered at your books - same as the board's oddsRec: flagged gone by oddspull, or (docs from before the flag)
-    # a cloud-pull record with no per-book prices, which only carried-over games have
-    if u and (u.get("gone") or (od.get("source") == "cloud" and not u.get("opt"))): u = None
+    # same as the board's oddsRec: a line the books took down (gone), or any record with no per-book prices (no opt: no book to bet at,
+    # only the books' middle line - it showed as a "5 books" bet, Dec 4 2026), is not used; the game falls back to ESPN's line
+    if u and (u.get("gone") or not u.get("opt")): u = None
     if not e: return u, bool(u)
     if u and pd.Timestamp(u["seen"]) >= pd.Timestamp(e["seen"]) - pd.Timedelta(hours=6):
         r = dict(u)
