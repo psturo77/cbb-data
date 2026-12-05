@@ -132,10 +132,13 @@ for ev in raw:
     p0 = prev.get(g["id"]); sh = a if flip else h       # the schedule's home team for this game, right now
     rec["open"] = reorient(dict(p0["open"]), sh, rec["sp"]) if p0 and p0.get("open") else dict(sp=rec["sp"], tot=rec["tot"], nvh=rec["nvh"], seen=seen, h=sh)
     out_games[g["id"]] = rec; fresh.add(g["id"]); matched += 1
-cut = now - pd.Timedelta(days=14)
+# Carried-over lines are kept only for games not yet started or started in the last 36 hours (the board's line check
+# reads the last line before tip-off). Dec 4 2026: 14 days of finished games (~600 records, ~200 KB) filled the 230 KB
+# budget, so every pull since Nov 27 had its per-book prices trimmed off and recs/alerts fell back to ESPN's DraftKings line.
+cut = now - pd.Timedelta(days=14); cut_start = now - pd.Timedelta(hours=36)
 for gid, r in prev.items():
-    if gid not in out_games and r.get("seen") and pd.Timestamp(r["seen"]) > cut:
-        # not in this pull: the books took the line down (or haven't re-posted it). Kept 14 days for history, flagged gone so the board,
+    if gid not in out_games and r.get("seen") and pd.Timestamp(r["seen"]) > cut and r.get("start") and pd.Timestamp(r["start"]) > cut_start:
+        # not in this pull: the books took the line down (or haven't re-posted it). Kept (see above), flagged gone so the board,
         # recs and alerts never price it as a bet (Nov 26 2026: a Washington @ Utah line from Nov 14 showed as a "5 books" bet for days)
         c = dict(r); c.pop("opt", None); c.pop("q", None); c["gone"] = True; out_games[gid] = c
 doc = dict(loaded=now.strftime("%Y-%m-%dT%H:%M:%SZ"), file="cloud pull", books=books,
@@ -144,6 +147,10 @@ doc = dict(loaded=now.strftime("%Y-%m-%dT%H:%M:%SZ"), file="cloud pull", books=b
            allBooks=sorted([dict(k=k, t=t) for k, t in {**{x["k"]: x["t"] for x in prev_doc.get("allBooks", [])}, **seen_books}.items()], key=lambda x: x["t"]),
            games=out_games, unmatched=sorted(unmatched), matched=matched, source="cloud")
 size = lambda: len(json.dumps(doc))
+# over budget: drop carried-over lines first (oldest game first), then per-book detail for the games furthest out
+for gid in sorted([i for i in out_games if i not in fresh], key=lambda i: out_games[i]["start"]):
+    if size() <= 230000: break
+    del out_games[gid]
 far = sorted(fresh, key=lambda i: out_games[i]["start"], reverse=True)
 for gid in far:
     if size() <= 230000: break
