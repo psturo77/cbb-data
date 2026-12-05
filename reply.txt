@@ -1,0 +1,14 @@
+espn_schedule: 1 game(s) listed home/away the other way round by ESPN - scores matched to hoopR's teams
+espn_schedule: ESPN lists 2003 games 14 days back to 28 ahead (1298 upcoming); hoopR had 2003; added 0, 2030 start-time/status/score updates; mbb_schedule_2027.parquet now 6078 games
+espn_schedule: ratings coverage, last 3 days: 96 of 115 Division I finals have hoopR box scores - MISSING 19: UConn Huskies at Illinois Fighting Illini; Harvard Crimson at Duke Blue Devils; Jarvis Christian Bulldogs at Prairie View A&M Panthers; Columbia Lions at New Haven Chargers; Grambling Tigers at Tennessee State Tigers; Brown Bears at Bryant Bulldogs
+Games through 2026-12-03; 23918 training games, 439 this season
+Ratings: 2026-27 through 2026-12-03; HCA 1.49-5.81
+Spread model: rating coef 1.004, missing-players coef -0.114, sigma_margin 11.20
+Closing lines saved: 0 new; upcoming games with ESPN lines: 113; teams with Miss > 0: 114
+players: 646 teams, 4120 players (383 teams from this season); coef -0.114; 192 KB
+props_proj: 1743 player projections for 162 games (2026-12-05 - 2026-12-06); 118 KB
+Today's slate: 121 games
+board recs: 2 made from a taken-down line, not graded: 401909568-s, 401921760-s
+board recs: 482 recorded, 444 graded: 222-218, ROI -3.8%, market moved our way 38% (spread 173-163, ROI -3.7%, market moved our way 40%; total 43-54, ROI -14.0%, market moved our way 28%; ml 6-1, ROI +125.0%; PRIME 29-33, ROI -8.1%, market moved our way 52%)
+props: 951 recorded, 919 graded | lean 0-1.5: 515 props, right 54%, flat ROI +0.7%; lean 1.5-3: 283 props, right 58%, flat ROI +6.7%; lean 3-99: 121 props, right 55%, flat ROI -1.1%
+Board updated.
