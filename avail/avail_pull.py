@@ -2,13 +2,14 @@
 Reads the widget's public endpoint (the same call the conference sites make for any visitor), 5 s between requests.
 Keeps, in <state dir>: avail_latest.json (current rows per conference), avail_log.csv (one row per player/game/status the
 first time it is seen, with the pull time - for measuring how fast lines move after a report), raw/<conf>.json (last response).
-No bet math reads it (Nov 24 2026 backtest on 2025-26: books moved ~0.6 of a new absence open->close, no edge vs close).
+Since Dec 5 2026 the odds loop reads raw/<conf>.json (pipeline/availability.py via injuries.py): official Out / back-from-absence
+players move the model line on the board and in alerts.
 usage: python3 avail_pull.py <state dir>"""
-import sys, os, json, time, csv, urllib.request, datetime as dt
+import sys, os, re, json, time, csv, urllib.request, datetime as dt
 ST = sys.argv[1]; os.makedirs(f"{ST}/raw", exist_ok=True)
 B, UA, SPORT = "https://app.hdintelligence.com", "Mozilla/5.0 (personal CBB model)", "Men's Basketball"
 CONFS = ["A10", "ACC", "B10", "B12", "BE", "MVC", "SEC"]
-KEYS = ("Team", "TeamDisplay", "Player", "Number", "Opponent", "OpponentDisplay", "Initial", "Gameday", "Week", "Kickoff", "GameTime", "Date")
+KEYS = ("Team", "TeamDisplay", "Player", "Number", "Opponent", "OpponentDisplay", "Initial", "Gameday", "Week", "Kickoff", "GameTime", "Date", "Status", "ReportType")
 now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 def post(path, body, conf):
     time.sleep(5)
@@ -17,7 +18,23 @@ def post(path, body, conf):
         "Referer": f"{B}/?source={conf}&sport=Men%27s%20Basketball&conf={conf}&type=report"})
     with urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
 def rows_of(d):
-    """report rows from either response shape: a list of rows, {data: [...]}, or game blocks holding rows"""
+    """report rows from either response shape: a list of rows, {data: [...]}, or game blocks holding rows.
+    Live shape (Dec 5 2026): {report_id: {ReportType, publishDate, games: [{teamName, teamDisplayName, rows: [{name: " #12 First
+    Last", status}]}, {...}]}} -> one row per player in the old field names (Player, Number, Team, Opponent, Gameday/Initial, Week)."""
+    if isinstance(d, dict) and any(isinstance(v, dict) and isinstance(v.get("games"), list) for v in d.values()):
+        out = []
+        for r in d.values():
+            g = r.get("games") if isinstance(r, dict) else None
+            if not isinstance(g, list) or len(g) != 2: continue
+            for i, b in enumerate(g):
+                o = g[1 - i]
+                for x in b.get("rows") or []:
+                    m = re.match(r"\s*#\s*(\d+)\s*(.*)", x.get("name", "")); num, nm = (m.group(1), m.group(2).strip()) if m else ("", x.get("name", "").strip())
+                    typ = r.get("ReportType", "")
+                    out.append({"Team": b.get("teamName"), "TeamDisplay": b.get("teamDisplayName"), "Player": nm, "Number": num,
+                                "Opponent": o.get("teamName"), "OpponentDisplay": o.get("teamDisplayName"), "Week": r.get("publishDate"),
+                                ("Gameday" if typ == "Game Day" else "Initial"): x.get("status"), "Status": x.get("status"), "ReportType": typ})
+        return out
     if isinstance(d, dict): d = d.get("data", [])
     out = []
     for x in d if isinstance(d, list) else []:

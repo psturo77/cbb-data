@@ -32,6 +32,11 @@ json.dump(meta, open("/tmp/raw/pull.json", "w"))
 print(json.dumps(meta))
 PY
 
+# official conference availability reports (public data, avail/avail_pull.py every 20 min) -> injuries.py (Dec 5 2026)
+rm -rf /tmp/avail; mkdir -p /tmp/avail
+if git fetch -q --depth 1 origin +refs/heads/avail-data:refs/remotes/origin/avail-data; then git archive refs/remotes/origin/avail-data | tar -x -C /tmp/avail; fi
+export AVAIL_DIR=/tmp/avail/raw
+
 # board inputs
 bash pipeline/vault.sh fetch board-data /tmp/bd
 for n in meta players espn props teams; do [ -f /tmp/bd/board_$n.json ] && cp /tmp/bd/board_$n.json /tmp/db/board/$n.json; done
