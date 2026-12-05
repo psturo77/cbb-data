@@ -1,0 +1,43 @@
+{
+ "updated": "2026-12-05T12:40:09Z",
+ "confs": {
+  "A10": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "ACC": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "B10": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "B12": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "BE": {
+   "n": 0,
+   "next": "2026-12-12",
+   "rows": []
+  },
+  "MVC": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "SEC": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  }
+ },
+ "notes": [
+  "B10: response has no rows I can read - check raw/B10.json"
+ ]
+}
