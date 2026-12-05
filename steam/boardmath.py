@@ -3,7 +3,9 @@ from math import erf, sqrt
 import re
 import pandas as pd
 # ---- the board's constants (keep in step with cbb-board.html)
-W = dict(open=0.5, close=0.15, openEarly=0.15, closeEarly=0.0, tot=0.25, totEarly=0.2, openMiss=1.0)
+# openEarly 0.15 -> 0.4 (Dec 5 2026, with the KenPom model terms; same change on the board): whole-system test with the board's early
+# rules (sigma 12.5, early market calibration), first five games 2024-25..2026-27: 306 bets, +7.3% ROI, CLV +3.08, positive every season.
+W = dict(open=0.5, close=0.15, openEarly=0.4, closeEarly=0.0, tot=0.25, totEarly=0.2, openMiss=1.0)
 # openMiss (Nov 21 2026): the missing-players term (slate field pmiss) counts in full against early lines - the market prices only
 # ~40% of it by the close but results show all of it (2023-26 openers, edge 1.5+: 814-584 vs 393-292). Same as the board's W.
 CAP, CAP_TOT, MIN_EV = 6.0, 10.0, 0.02
