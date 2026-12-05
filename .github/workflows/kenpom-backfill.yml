@@ -1,0 +1,50 @@
+name: KenPom backfill (one-off)
+# Dec 5 2026: pulls KenPom's point-in-time archive, preseason ratings and fanmatch predictions for the backtest
+# (kenpom/backfill.py). Run by hand. Resumable: each run restores the encrypted kenpom-data branch, skips what it already
+# has, and pushes the result back encrypted (pipeline/vault.sh). KenPom data is never stored or logged in plain text
+# (API terms: no API data or anything derived from it on a public site or database).
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max requests this run (0 = no limit; use a small number for a test)"
+        default: "0"
+      seasons:
+        description: "KenPom years, comma-separated (2024 = 2023-24)"
+        default: "2024,2025,2026,2027"
+
+concurrency:
+  group: kenpom-backfill
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: |
+            pipeline
+            kenpom
+      - name: Pull and store (encrypted)
+        env:
+          DATA_KEY: ${{ secrets.DATA_KEY }}
+          KENPOM_API_KEY: ${{ secrets.KENPOM_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -n "$KENPOM_API_KEY" ] || { echo "KENPOM_API_KEY secret is missing"; exit 1; }
+          KP="$RUNNER_TEMP/kp"; mkdir -p "$KP"
+          bash pipeline/vault.sh fetch kenpom-data "$KP" 2>/dev/null && echo "restored $(find "$KP" -name '*.json' | wc -l) files" || echo "no kenpom-data branch yet - starting fresh"
+          python3 kenpom/backfill.py "$KP" "${{ inputs.limit }}" "${{ inputs.seasons }}" || echo "backfill stopped with an error - saving what it has"
+          P="$RUNNER_TEMP/kpub"; mkdir -p "$P"
+          bash pipeline/vault.sh seal "$KP" "$P/data.enc"
+          cd "$P"
+          git init -q -b kenpom-data
+          git config user.name "cbb-data-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -q -m "KenPom backfill $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push -f -q "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" kenpom-data
+          echo "kenpom-data published (encrypted)"
