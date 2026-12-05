@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
 # One odds cycle (Nov 21 2026): pull The Odds API, build the board writes with odds_run.py, send new bets to ntfy, publish to odds-raw.
 # Run from the repo root by .github/workflows/odds-pull.yml, which repeats it every 5-10 minutes inside one job.
-# env: ODDS_API_KEY, NTFY_TOPIC, NTFY_TEST (0/1), MODE (scheduled|manual|quick), PROPS_FORCE (0/1), BUILD (numeric build id), GH_TOKEN, REPO
+# env: DATA_KEY, ODDS_API_KEY, NTFY_TOPIC, NTFY_TEST (0/1), MODE (scheduled|manual|quick), PROPS_FORCE (0/1), BUILD (numeric build id), GH_TOKEN, REPO
 set -u
 rm -rf /tmp/raw /tmp/bd /tmp/prev /tmp/db /tmp/out /tmp/out_failed /tmp/props_day.txt
 mkdir -p /tmp/raw/prop /tmp/bd /tmp/prev /tmp/db/board /tmp/db/slate /tmp/db/rec /tmp/db/prop
 
 # previous state first: the pull asks for the books in state/prefs.json
-if git fetch -q --depth 1 origin +refs/heads/odds-raw:refs/remotes/origin/odds-raw; then git archive refs/remotes/origin/odds-raw | tar -x -C /tmp/prev; fi
+# (branches are encrypted since Dec 5 2026 - vault.sh opens them, or copies plain files from an older build)
+bash pipeline/vault.sh fetch odds-raw /tmp/prev || echo "vault: could not read the previous odds-raw state"
 
 python3 - <<'PY'
 import os, json, urllib.request, urllib.error, datetime
@@ -32,8 +33,7 @@ print(json.dumps(meta))
 PY
 
 # board inputs
-git fetch -q --depth 1 origin +refs/heads/board-data:refs/remotes/origin/board-data
-git archive refs/remotes/origin/board-data | tar -x -C /tmp/bd
+bash pipeline/vault.sh fetch board-data /tmp/bd
 for n in meta players espn props teams; do [ -f /tmp/bd/board_$n.json ] && cp /tmp/bd/board_$n.json /tmp/db/board/$n.json; done
 cp pipeline/teammap.json /tmp/db/board/teammap.json
 for f in /tmp/bd/slate_d*.json; do cp "$f" "/tmp/db/slate/$(basename "$f" | sed 's/^slate_//')"; done
@@ -90,7 +90,7 @@ for f in ("/tmp/raw/state/alert_log.json", "/tmp/raw/out/alert_log.json"): json.
 PY
 echo "{\"mode\":\"$MODE\", \"built_at\": \"$(date -u +%Y-%m-%dT%H:%M:%SZ)\", \"run\": \"$BUILD\"}" > /tmp/raw/out/run.json
 [ -f /tmp/raw/out/alerted.json ] && python3 -c "import json,sys; f=sys.argv[1]; d=json.load(open(f)); d['build']=sys.argv[2]; json.dump(d, open(f,'w'))" /tmp/raw/out/alerted.json "$BUILD" || true
-cat /tmp/raw/out/reply.txt 2>/dev/null || cat /tmp/out_failed
+[ -f /tmp/out_failed ] && cat /tmp/out_failed   # reply.txt is not printed: it has bet edges (it reaches the board through the encrypted branch)
 
 # new bets to ntfy
 python3 - <<'PY'
@@ -110,9 +110,12 @@ try: urllib.request.urlopen(req, timeout=20).read(); print(f"sent {len(lines)} l
 except Exception as e: print("ntfy send failed:", type(e).__name__)
 PY
 
-# publish
-cd /tmp/raw
-rm -rf .git; git init -q -b odds-raw
+# publish: everything encrypted in data.enc; only out/run.json (mode, build time, build id) stays readable, for the Claude odds task's wait loop
+rm -rf /tmp/pub; mkdir -p /tmp/pub/out
+bash pipeline/vault.sh seal /tmp/raw /tmp/pub/data.enc || { echo "vault: seal failed - nothing published"; exit 1; }
+cp /tmp/raw/out/run.json /tmp/pub/out/run.json
+cd /tmp/pub
+git init -q -b odds-raw
 git config user.name "cbb-odds-bot"; git config user.email "actions@users.noreply.github.com"
 git add -A && git commit -q -m "Odds build $BUILD $(head -c 60 pull.json)"
 git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" odds-raw && echo "published build $BUILD"

@@ -1,4 +1,6 @@
 name: CBB odds pull
+# Dec 5 2026: odds-raw is published encrypted (pipeline/vault.sh, secret DATA_KEY) except out/run.json, and cycle output stays
+# out of this public log - once KenPom feeds the model its numbers can't be shown publicly.
 # Since Nov 21 2026: one run loops pipeline/odds_cycle.sh every 2 min from 3:30-7:30 PM ET (when books post openers) and every
 # 3 min otherwise (10 min if credits run short before the monthly reset), 7 AM-midnight ET, for about 50 min; the cron below starts a new run every 15 min, so one is always queued
 # (GitHub drops or delays many scheduled starts), and each scheduled-mode run queues the next one itself when it ends. Each cycle asks for your books + Pinnacle only: 1 credit (was 3). Each cycle runs
@@ -53,6 +55,7 @@ jobs:
           MODE: ${{ inputs.mode || 'scheduled' }}
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          DATA_KEY: ${{ secrets.DATA_KEY }}
         run: |
           pip install -q pandas
           # Nov 27 2026 (Peter): runs around the clock so new-bet alerts can arrive at any hour.
@@ -61,7 +64,9 @@ jobs:
             hm=$(( 10#$(TZ=America/New_York date +%H) * 60 + 10#$(TZ=America/New_York date +%M) ))
             i=$((i + 1)); c0=$(date +%s)
             echo "::group::cycle $i ($(TZ=America/New_York date +%H:%M) ET)"
-            BUILD="${{ github.run_id }}$(printf %02d $i)" bash pipeline/odds_cycle.sh || echo "cycle $i failed"
+            # cycle output goes to a file: this log is public, and model numbers / bet edges can't be shown publicly (Dec 5 2026)
+            BUILD="${{ github.run_id }}$(printf %02d $i)" bash pipeline/odds_cycle.sh > /tmp/cycle.log 2>&1 || echo "cycle $i failed"
+            grep -E "^\{\"pulled_at|published build|failed|Traceback|Error|vault:|credit" /tmp/cycle.log | head -15 || true
             echo "::endgroup::"
             [ "$MODE" != "scheduled" ] && break
             # every 2 min 3:30-7:30 PM ET (openers), every 3 min otherwise (~400 credits a day of the 20,000-a-month plan).

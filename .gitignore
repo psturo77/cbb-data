@@ -1,0 +1,10 @@
+# model outputs: committed only encrypted, in private/main.enc (pipeline/vault.sh, Dec 5 2026)
+teams.csv
+model.csv
+meta.json
+paper.csv
+pregame_inputs.csv
+forecast_replay.csv
+forecast_log.csv
+rec_first_seen.csv
+steam/model.json
