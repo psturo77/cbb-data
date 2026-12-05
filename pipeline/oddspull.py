@@ -112,8 +112,10 @@ for ev in raw:
         if allow and bm["key"] not in allow: continue
         bi = bidx(bm.get("title", bm["key"])); nb += 1
         upd = max(upd or bm.get("last_update", ""), bm.get("last_update", ""))
-        if homeO in sp and sp[homeO].get("point") is not None: SH.append([sp[homeO]["point"], sp[homeO]["price"], bi])
-        if awayO in sp and sp[awayO].get("point") is not None: SA.append([sp[awayO]["point"], sp[awayO]["price"], bi])
+        # a 4th element, when the pull has it: the book's bet-slip link for that exact price (includeLinks; Dec 4 2026)
+        lk = lambda o: [o["link"]] if isinstance(o.get("link"), str) and o["link"].startswith("https://") else []
+        if homeO in sp and sp[homeO].get("point") is not None: SH.append([sp[homeO]["point"], sp[homeO]["price"], bi] + lk(sp[homeO]))
+        if awayO in sp and sp[awayO].get("point") is not None: SA.append([sp[awayO]["point"], sp[awayO]["price"], bi] + lk(sp[awayO]))
         if "Over" in tt and tt["Over"].get("point") is not None: OV.append([tt["Over"]["point"], tt["Over"]["price"], bi])
         if "Under" in tt and tt["Under"].get("point") is not None: UN.append([tt["Under"]["point"], tt["Under"]["price"], bi])
         if homeO in ml: MH.append([ml[homeO]["price"], bi])
@@ -128,7 +130,7 @@ for ev in raw:
                mlh=best(MH)[0] if MH else None, mla=best(MA)[0] if MA else None,
                mid=dict(sp=m_sp, tot=m_tot), anchor="Pinnacle" if "sp" in pin else None,
                opt=dict(sh=frontier(SH, 1), sa=frontier(SA, 1), ov=frontier(OV, -1), un=frontier(UN, 1), mh=best(MH), ma=best(MA)),
-               q=dict(sh=SH, sa=SA, ov=OV, un=UN, mh=MH, ma=MA))   # every book's quote, for the board's bet detail (bet math uses opt)
+               q=dict(sh=[x[:3] for x in SH], sa=[x[:3] for x in SA], ov=OV, un=UN, mh=MH, ma=MA))   # every book's quote, for the board's bet detail (bet math uses opt)
     p0 = prev.get(g["id"]); sh = a if flip else h       # the schedule's home team for this game, right now
     rec["open"] = reorient(dict(p0["open"]), sh, rec["sp"]) if p0 and p0.get("open") else dict(sp=rec["sp"], tot=rec["tot"], nvh=rec["nvh"], seen=seen, h=sh)
     out_games[g["id"]] = rec; fresh.add(g["id"]); matched += 1

@@ -181,11 +181,11 @@ def arbs_for(o, books=None):
     def pair(A, B, kind, gap, sa, sb):
         for a in A or []:
             for b in B or []:
-                if a[-1] == b[-1]: continue
+                if a[2] == b[2]: continue          # [line, price, book index, (bet-slip link)]
                 w = gap(a[0], b[0]); s = 1 / dec(a[1]) + 1 / dec(b[1])
                 if w < -1e-9: continue
                 if s < 1 - 1e-9 or (w >= 1 - 1e-9 and s <= 1.06):
-                    out.append(dict(kind=kind, a=(sa, a[0], a[1], bk(a[-1])), b=(sb, b[0], b[1], bk(b[-1])), width=w, sum=s, arb=s < 1 - 1e-9))
+                    out.append(dict(kind=kind, a=(sa, a[0], a[1], bk(a[2])), b=(sb, b[0], b[1], bk(b[2])), width=w, sum=s, arb=s < 1 - 1e-9))
     pair(opt.get("sh"), opt.get("sa"), "spread", lambda x, y: x + y, "home", "away")
     if "total" in MARKETS: pair(opt.get("un"), opt.get("ov"), "total", lambda u, v: u - v, "under", "over")
     if "ml" in MARKETS and opt.get("mh") and opt.get("ma"):

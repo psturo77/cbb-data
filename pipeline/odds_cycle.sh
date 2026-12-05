@@ -14,9 +14,10 @@ import os, json, urllib.request, urllib.error, datetime
 key = os.environ["ODDS_API_KEY"]
 try: books = (json.load(open("/tmp/prev/state/prefs.json")) or {}).get("books") or []
 except Exception: books = []
+# includeLinks: each book's bet-slip link per price, for the board's "Open bet slip" button (Dec 4 2026)
 # your books + Pinnacle (the market line): up to 10 bookmakers cost 1 credit; without a book list, every book in us/us2/eu (3 credits)
 sel = "bookmakers=" + ",".join(sorted(set(books) | {"pinnacle"})) if books and len(set(books) | {"pinnacle"}) <= 10 else "regions=us,us2,eu"
-url = f"https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds?{sel}&markets=spreads&oddsFormat=american&apiKey={key}"
+url = f"https://api.the-odds-api.com/v4/sports/basketball_ncaab/odds?{sel}&markets=spreads&oddsFormat=american&includeLinks=true&includeSids=true&apiKey={key}"
 meta = {"pulled_at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "query": sel}
 try:
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "CBB-model"}), timeout=60) as r:
