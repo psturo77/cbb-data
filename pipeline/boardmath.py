@@ -10,6 +10,7 @@ CAP, CAP_TOT, MIN_EV = 6.0, 10.0, 0.02
 TOT_STAKE = 0.5    # totals staked at half (same as the board): small, over-heavy test sample; back to 1 if live CLV holds up
 MARKETS = {"spread"}   # bet types the board recommends and alerts (totals and moneylines switched off Nov 10 2026; add "total"/"ml" to restore)
 KELLY = 0.125      # stake = Kelly fraction (board default 'Cautious' 1/8, cap 1.5u; 'Standard' 1/4, cap 3u)
+EV_STAKE_CAP = 0.08  # Dec 5 2026 review: stakes stop growing above an 8% edge (live 10%+ recs 14-26); same as the board
 Phi = lambda x: 0.5 * (1 + erf(x / sqrt(2)))
 payout = lambda p: p / 100 if p > 0 else 100 / -p
 implied = lambda p: -p / (-p + 100) if p < 0 else 100 / (p + 100)
@@ -94,7 +95,7 @@ def bets_for(g, o, sdm=11.2, sdt=16.7, books=None):
             w_, l_ = chances(-ft, -credited_line("total", "under", L, o), sdt); out.append(dict(market="total", side="under", line=L, price=P, book=bk(i), p=w_, ev=w_ * payout(P) - l_, cut=cred_cut("total", "under", L, o)))
     out = [b for b in out if b["book"] and not re.fullmatch(r"\d+ books", str(b["book"]))]
     for b in out:
-        b["units"] = (TOT_STAKE if b["market"] == "total" else 1.0) * max(0.0, min(12 * KELLY, 100 * KELLY * b["ev"] / payout(b["price"])))
+        b["units"] = (TOT_STAKE if b["market"] == "total" else 1.0) * max(0.0, min(12 * KELLY, 100 * KELLY * min(b["ev"], EV_STAKE_CAP) / payout(b["price"])))
         if o.get("anchor"):        # a book 1+ pt better for you than Pinnacle
             v = (b["line"] - o["sp"] if b["side"] == "home" else b["line"] + o["sp"]) if b["market"] == "spread" else \
                 (o["tot"] - b["line"] if b["side"] == "over" else b["line"] - o["tot"]) if b["market"] == "total" else None
