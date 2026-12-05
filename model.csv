@@ -1,17 +1,17 @@
 target,type,col1,col2,col3,cap,coef,se,label
-margin,diff,Net,,,,1.0035844877120634,0.009157888403907464,"Team rating difference (points, home - away)"
-margin,home,HCA,,,,0.6928400736808282,0.046775387455259256,Home team's home-court edge (0 if neutral)
+margin,diff,Net,,,,1.0035844877120634,0.009157888403907466,"Team rating difference (points, home - away)"
+margin,home,HCA,,,,0.6928400736808282,0.04677538745525937,Home team's home-court edge (0 if neutral)
 margin,rest_diff,LastGameSerial,,,2,1.569187942214884,0.48421312237924774,Rest days difference (capped at 2)
-margin,const,,,,,0.47435304293396274,0.17355286125344357,Intercept
+margin,const,,,,,0.47435304293396274,0.17355286125344396,Intercept
 margin,diff,Miss,,,,-0.11371097847089741,0.011327378041310933,Missing regulars (value of players who sat the last game)
 margin,diff,MktAdj,,,,1.0,,"Market correction (team difference, from closing lines)"
 margin,home,MktHome,,,,1.0,,Market correction to home court
 margin,none,,,,,0.0,,
 margin,none,,,,,0.0,,
 margin,none,,,,,0.0,,
-total,paceadj,AdjT,AdjO,AdjD,,1.0666262602105545,0.022956447772791735,Pace-adjusted expected points
-total,avg,AdjT,,,,1.4714621008089162,0.07978271905701095,Average tempo
-total,const,,,,,-111.68660154062657,4.117328762979177,Intercept
+total,paceadj,AdjT,AdjO,AdjD,,1.0666262602105545,0.022956447772781812,Pace-adjusted expected points
+total,avg,AdjT,,,,1.4714621008089162,0.07978271905701532,Average tempo
+total,const,,,,,-111.68660154062657,4.117328762980989,Intercept
 total,sum,TotAdj,,,,1.0,,"Market correction (both teams, from closing totals)"
 total,avg,TotShift,,,,1.0,,Market correction to the league-wide total
 total,none,,,,,0.0,,
