@@ -27,7 +27,7 @@ def jobs():
     for y in SEASONS:
         yield f"teams/{y}.json", {"endpoint": "teams", "y": y}
         yield f"preseason/{y}.json", {"endpoint": "archive", "preseason": "true", "y": y}
-        yield f"final/{y}.json", {"endpoint": "ratings", "y": y}
+        if y < today.year + (1 if today.month >= 8 else 0): yield f"final/{y}.json", {"endpoint": "ratings", "y": y}   # finished seasons only
     for y in sorted(SEASONS, reverse=True):          # newest season first
         d, end = datetime.date(y - 1, 11, 1), min(datetime.date(y, 4, 10), today)
         while d <= end:
@@ -78,7 +78,8 @@ for rel, params in jobs():
         if ok:
             os.makedirs(os.path.dirname(path), exist_ok=True)
             json.dump(data, open(path, "w"), separators=(",", ":")); got += 1
-    if not ok and code in (200, 204, 404):
+    recent = rel.split("/")[-1][:10] >= (today - datetime.timedelta(days=2)).isoformat()   # today's file may just not be posted yet
+    if not ok and code in (200, 204, 404) and not recent:
         misses[rel] = code          # no data for that date (e.g. archive gaps, no games) - not retried
     elif not ok:
         print(f"HTTP {code} on {params['endpoint']} - will retry next run")

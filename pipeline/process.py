@@ -34,6 +34,13 @@ Model (tuned on 2021-22..2024-25, tested out of sample on 2025-26 against ESPN l
     Then blended 50/50 with ESPN's preseason BPI when bpi_preseason_YYYY.csv exists (see BPI_W).
     Leave-one-season-out: prior error 4.50 -> 4.12 pts (2026 from the preseason roster: 4.71 -> 4.32); Nov 3-23 2025
     games from preseason ratings alone: MAE 10.35 -> 10.00.
+  * KenPom (Dec 5 2026): two extra spread terms, KPDiff = KenPom AdjEM difference from the latest KenPom archive
+    snapshot dated BEFORE the game day, and KPpreDiff = KenPom preseason AdjEM difference. Data from the KenPom API
+    (kenpom.com), read from KP_DIR (the decrypted kenpom-data branch; pipeline/kenpom_map.json maps KenPom names to ESPN
+    ids). Fitted on 2023-24+ training rows only (KenPom data starts there). Walk-forward, same single fit on later games:
+    later-game miss 2024-25 8.797 -> 8.754, 2025-26 8.837 -> 8.797; simple opener bets +2.0% -> +4.5% ROI (2,494 -> 2,111
+    bets); early games unchanged. KenPom-derived numbers never go into public files: games.csv is written without them,
+    everything else is sealed by vault.sh. Without KP_DIR the model is exactly the previous one.
 Outputs: teams.csv, model.csv (the recipe the workbook follows), games.csv, meta.json
 """
 import sys, os, re, glob, json
@@ -53,6 +60,37 @@ MKT = dict(lam=1.0, lam_home=20.0, half_life=30.0)      # market correction (see
 MKT_TOT = dict(lam=3.0, lam_shift=15.0, half_life=30.0)  # totals version: corrections add (home + away)
 EPOCH = pd.Timestamp("1899-12-30")
 log = lambda *a: print(*a, file=sys.stderr, flush=True)
+KP_DIR = os.environ.get("KP_DIR", "")
+KP_COLS = ["KPDiff", "KPpreDiff"]
+
+
+def kenpom():
+    """KenPom AdjEM by snapshot date and preseason AdjEM by season, keyed by ESPN team id. None without KP_DIR."""
+    if not KP_DIR or not os.path.isdir(f"{KP_DIR}/archive"): return None
+    M = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "kenpom_map.json")))
+    arch, pre = {}, {}
+    for f in glob.glob(f"{KP_DIR}/archive/*.json"):
+        arch[os.path.basename(f)[:-5]] = {M[x["TeamName"]]: float(x["AdjEM"]) for x in json.load(open(f)) if x["TeamName"] in M}
+    for f in glob.glob(f"{KP_DIR}/preseason/*.json"):
+        pre[int(os.path.basename(f)[:-5])] = {M[x["TeamName"]]: float(x["AdjEM"]) for x in json.load(open(f)) if x["TeamName"] in M}
+    if not arch: return None
+    log(f"KenPom: {len(arch)} daily snapshots ({min(arch)} to {max(arch)}), preseason for {sorted(pre)}")
+    return dict(dates=sorted(arch), arch=arch, pre=pre)
+KP = kenpom()
+
+
+def kp_at(season, day):
+    """(AdjEM by team as of the latest snapshot dated before `day` in `season`, preseason AdjEM by team), or (None, None).
+    Before the season's first snapshot the preseason ratings stand in for the current ones."""
+    if KP is None or season not in KP["pre"]: return None, None
+    import bisect
+    d = str(pd.Timestamp(day).date()); i = bisect.bisect_left(KP["dates"], d) - 1
+    cur = KP["arch"][KP["dates"][i]] if i >= 0 and KP["dates"][i] >= f"{season - 1}-08-01" else None
+    return (cur or KP["pre"][season]), KP["pre"][season]
+
+
+def kp_diff(tab, h, a):
+    return tab[h] - tab[a] if tab is not None and h in tab and a in tab else np.nan
 
 
 def season_files(kind, pattern):
@@ -384,6 +422,7 @@ for y in seasons:
             r, hca_t, hca = solve_margin(pg, idx, day, pr_r, pr_h, BASE)
             ao, ad, at, *_ = solve_eff(pt, idx, day, pr_o, pr_d, pr_t, BASE)
             bx = box_avgs(pt)
+            kc, kpre = kp_at(y, day)
             for gm in today.itertuples(index=False):
                 if cnt.get(gm.hid, 0) < MIN_PRIOR or cnt.get(gm.aid, 0) < MIN_PRIOR: continue
                 hi, ai = idx[gm.hid], idx[gm.aid]
@@ -400,7 +439,8 @@ for y in seasons:
                     RebDiff=H.reb - A.reb, TODiff=H.to - A.to,
                     PaceAdj=(at[hi] + at[ai]) / 2 * (ao[hi] + ad[ai] + ao[ai] + ad[hi]) / 200,
                     AvgTempo=(at[hi] + at[ai]) / 2, SumPPG=H.ppg + A.ppg, SumOpp=H.opp + A.opp,
-                    Season=f"{y-1}-{str(y)[2:]}", MissDiff=mdiff(gm)))
+                    Season=f"{y-1}-{str(y)[2:]}", MissDiff=mdiff(gm),
+                    KPDiff=kp_diff(kc, gm.hid, gm.aid), KPpreDiff=kp_diff(kpre, gm.hid, gm.aid)))
         if y == latest and not latest_done:
             if not (y > FIRST and len(pg) >= 30):      # first days of the season: the preseason ratings
                 base = finals[y - 1].attrs["hca"] if (y - 1) in finals else 3.0
@@ -408,6 +448,7 @@ for y in seasons:
                 if (y - 1) in finals:
                     mu0, tmu0 = finals[y - 1].attrs["mu"], float(finals[y - 1].AdjT.mean())
                     ao, ad, at = mu0 + np.asarray(pr_o), mu0 - np.asarray(pr_d), tmu0 + np.asarray(pr_t)
+            kc, kpre = kp_at(y, day)
             for gm in today.itertuples(index=False):
                 hi, ai = idx[gm.hid], idx[gm.aid]
                 rh = (day - last_play[gm.hid]).days if gm.hid in last_play else 99
@@ -416,7 +457,8 @@ for y in seasons:
                                      RatingDiff=r[hi] - r[ai], HCAh=hca_t[hi] * (1 - gm.neutral),
                                      RestDiff=min(rh, REST_CAP) - min(ra, REST_CAP), MissDiff=mdiff(gm),
                                      PaceAdj=(at[hi] + at[ai]) / 2 * (ao[hi] + ad[ai] + ao[ai] + ad[hi]) / 200,
-                                     AvgTempo=(at[hi] + at[ai]) / 2))
+                                     AvgTempo=(at[hi] + at[ai]) / 2,
+                                     KPDiff=kp_diff(kc, gm.hid, gm.aid), KPpreDiff=kp_diff(kpre, gm.hid, gm.aid)))
         for gm in today.itertuples(index=False):
             last_play[gm.hid] = day; last_play[gm.aid] = day
     end = g.date.max() + pd.Timedelta(days=1)
@@ -461,12 +503,19 @@ for c in ("ppg", "opp", "fg", "fg3", "reb", "to"):
 team["LastGame"] = pd.to_datetime(team.LastGame).fillna(pd.Timestamp(f"{latest}-03-01"))
 team["LastGameSerial"] = (team.LastGame - EPOCH).dt.days
 team["HomeFlag"] = 1.0
+# KenPom for upcoming games: latest snapshot dated on or before today (= before today's games) and this season's preseason
+kseason = upcoming if (latest_done and roster(upcoming) is not None) else latest
+kc, kpre = kp_at(kseason, pd.Timestamp.now(tz="America/New_York").date() + pd.Timedelta(days=1))
+if kc is not None:
+    team["KP"] = pd.Series(team.index.map(kc), index=team.index).astype(float)
+    team["KPpre"] = pd.Series(team.index.map(kpre), index=team.index).astype(float)
+    for c in ("KP", "KPpre"): team[c] = team[c].fillna(team[c].quantile(0.05))     # non-KenPom teams: low end of D1
 team = team.drop_duplicates("Team")
 
 # ================================================================== model fit -> recipe
 G = pd.DataFrame(rows)
 G["Margin"] = G.HomeScore - G.AwayScore; G["Total"] = G.HomeScore + G.AwayScore; G["HomeAdv"] = 1 - G.Neutral
-G.drop(columns=["Margin", "Total", "HomeAdv"]).to_csv(f"{OUT}/games.csv", index=False)
+G.drop(columns=["Margin", "Total", "HomeAdv"] + [c for c in KP_COLS if c in G]).to_csv(f"{OUT}/games.csv", index=False)   # public: no KenPom-derived columns
 
 def ols(df, y, xs):
     X = np.c_[df[xs].values, np.ones(len(df))]
@@ -487,8 +536,12 @@ TERM = {"RatingDiff": ("diff", "Net", "", "", "Team rating difference (points, h
         "RebDiff": ("diff", "reb", "", "", "Rebound margin difference"), "TODiff": ("diff", "to", "", "", "Turnover margin difference"),
         "PaceAdj": ("paceadj", "AdjT", "AdjO", "AdjD", "Pace-adjusted expected points"),
         "AvgTempo": ("avg", "AdjT", "", "", "Average tempo"),
-        "SumPPG": ("sum", "ppg", "", "", "Sum of PPG"), "SumOpp": ("sum", "opp", "", "", "Sum of Opp PPG")}
-fits = {"spread_eff": ols(G, "Margin", ["RatingDiff", "HCAh", "RestDiff", "MissDiff"]),
+        "SumPPG": ("sum", "ppg", "", "", "Sum of PPG"), "SumOpp": ("sum", "opp", "", "", "Sum of Opp PPG"),
+        "KPDiff": ("diff", "KP", "", "", "KenPom AdjEM difference (kenpom.com)"),
+        "KPpreDiff": ("diff", "KPpre", "", "", "KenPom preseason AdjEM difference (kenpom.com)")}
+EFF = ["RatingDiff", "HCAh", "RestDiff", "MissDiff"]
+use_kp = "KP" in team and all(c in G for c in KP_COLS) and G[KP_COLS].notna().all(axis=1).sum() >= 3000
+fits = {"spread_eff": ols(G.dropna(subset=KP_COLS), "Margin", EFF + KP_COLS) if use_kp else ols(G, "Margin", EFF),
         "spread_box": ols(G, "Margin", ["HomeAdv", "PPGDiff", "OppPPGDiff", "FGDiff", "FG3Diff", "RebDiff", "TODiff"]),
         "total_eff": ols(G, "Total", ["PaceAdj", "AvgTempo"]),
         "total_box": ols(G, "Total", ["SumPPG", "SumOpp"])}
@@ -499,11 +552,11 @@ to_pick = "total_eff" if fits["total_eff"]["adjr2"] >= fits["total_box"]["adjr2"
 def market_correction(fit):
     """Ridge fit of (closing-line home margin - model's pre-game margin) = adj[home] - adj[away] + home*(1-neutral)."""
     zero = (pd.Series(0.0, index=team.index), 0.0, 0)
-    if not cur_rows or not os.path.exists(f"{OUT}/lines.csv") or not set(fit["xs"]) <= {"RatingDiff", "HCAh", "RestDiff", "MissDiff"}: return zero
+    if not cur_rows or not os.path.exists(f"{OUT}/lines.csv") or not set(fit["xs"]) <= {"RatingDiff", "HCAh", "RestDiff", "MissDiff"} | set(KP_COLS): return zero
     L = pd.read_csv(f"{OUT}/lines.csv", dtype={"game_id": str})
     L["line"] = L.spread_close.fillna(L.spread_open)
     if "home_id" not in L: L["home_id"] = np.nan
-    C = pd.DataFrame(cur_rows).merge(L[["game_id", "line", "home_id"]].dropna(subset=["line"]), on="game_id")
+    C = pd.DataFrame(cur_rows).merge(L[["game_id", "line", "home_id"]].dropna(subset=["line"]), on="game_id").dropna(subset=fit["xs"])
     flip = C.home_id.notna() & (pd.to_numeric(C.home_id, errors="coerce") == C.aid)   # ESPN listed it the other way round
     C.loc[flip, "line"] = -C.loc[flip, "line"]
     if len(C) < 20: return zero
@@ -547,7 +600,7 @@ team["TotAdj"] = tot_adj.round(3); team["TotShift"] = round(tot_shift, 3)
 team["MktAdj"] = mkt_adj.round(3); team["MktHome"] = round(mkt_home, 3)
 team["Miss"] = team["Miss"].fillna(0.0).round(2) if "Miss" in team else 0.0
 cols = ["Team", "AdjO", "AdjD", "AdjT", "ppg", "opp", "fg", "fg3", "reb", "to", "gp", "Net", "HCA", "LastGameSerial", "HomeFlag",
-        "MktAdj", "MktHome", "Miss", "TotAdj", "TotShift"]
+        "MktAdj", "MktHome", "Miss", "TotAdj", "TotShift"] + (["KP", "KPpre"] if use_kp else [])
 team[cols].sort_values("Team").to_csv(f"{OUT}/teams.csv", index=False)
 
 def recipe(target, fit, slots=10):
@@ -583,7 +636,7 @@ lab = lambda y: f"{y-1}-{str(y)[2:]}"
 meta = {"seasons": [lab(y) for y in seasons if y > FIRST], "games": int(len(G)),
         "games_by_season": {k: int(v) for k, v in G.groupby("Season").size().items()},
         "data_through": str(through.date()), "stats_season": lab(stats_season), "stats_through": stats_through,
-        "teams": int(len(team)), "prior_coef": prior_coef, "engine": "v3m",
+        "teams": int(len(team)), "prior_coef": prior_coef, "engine": "v3m+kp" if use_kp else "v3m", "kenpom": bool(use_kp),
         "market_correction_games": int(mkt_n), "total_correction_games": int(tot_n)}
 json.dump(meta, open(f"{OUT}/meta.json", "w"), indent=1)
 log(json.dumps(meta))

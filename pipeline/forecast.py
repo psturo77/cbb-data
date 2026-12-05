@@ -41,6 +41,7 @@ S = S.drop_duplicates("game_id").set_index("game_id")
 M = pd.read_csv(f"{REPO}/model.csv")
 mg = M[M.target == "margin"].set_index("col1").coef; tg = M[M.target == "total"]
 coef = dict(rd=mg.get("Net", 0), hca=mg.get("HCA", 0), rest=mg.get("LastGameSerial", 0), miss=mg.get("Miss", 0),
+            kp=mg.get("KP", 0), kppre=mg.get("KPpre", 0),          # KenPom terms (Dec 5 2026); 0 if the model has none
             c=float(M[(M.target == "margin") & (M.type == "const")].coef.iloc[0]))
 tco = dict(pace=float(tg[tg.type == "paceadj"].coef.iloc[0]), tmp=float(tg[tg.type == "avg"].coef.iloc[0]),
            c=float(tg[tg.type == "const"].coef.iloc[0]))
@@ -105,6 +106,8 @@ P["margin"] = np.where(same, s.home_score.values - s.away_score.values, s.away_s
 P["total"] = (s.home_score.values + s.away_score.values).astype(float)
 P["start"] = s.start.values
 P["pm0"] = coef["rd"] * P.RatingDiff + coef["hca"] * P.HCAh + coef["rest"] * P.RestDiff + coef["miss"] * P.MissDiff + coef["c"]
+for k, col in (("kp", "KPDiff"), ("kppre", "KPpreDiff")):
+    if coef[k] and col in P: P["pm0"] += coef[k] * P[col].fillna(0.0)
 P["pt0"] = tco["pace"] * P.PaceAdj + tco["tmp"] * P.AvgTempo + tco["c"]
 # lines in the replay's orientation (P.hid = home). ESPN's home_id when it has one, else the schedule's home team.
 l = L.reindex(P.game_id)

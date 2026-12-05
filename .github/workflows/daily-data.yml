@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
   push:                      # also when the pipeline itself changes, so a fix takes effect the same day
     branches: [main]
-    paths: ["pipeline/**", ".github/workflows/daily-data.yml"]
+    paths: ["pipeline/**", "kenpom/**", ".github/workflows/daily-data.yml"]
 
 concurrency:
   group: daily-data
@@ -44,6 +44,28 @@ jobs:
         env:
           DATA_KEY: ${{ secrets.DATA_KEY }}
         run: bash pipeline/vault.sh main-open
+      - name: KenPom ratings (kenpom.com API; stored only encrypted on branch kenpom-data - see kenpom/backfill.py)
+        env:
+          DATA_KEY: ${{ secrets.DATA_KEY }}
+          KENPOM_API_KEY: ${{ secrets.KENPOM_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Dec 5 2026: the spread model uses KenPom's current and preseason AdjEM (pipeline/process.py, KP_DIR).
+          # Pulls only what's new (today's archive snapshot and predictions, a few requests). If anything fails, the model
+          # still runs on the last saved KenPom data; with none at all it falls back to the pre-KenPom recipe.
+          KP="$RUNNER_TEMP/kp"; mkdir -p "$KP"
+          bash pipeline/vault.sh fetch kenpom-data "$KP" 2>/dev/null || echo "no saved KenPom data"
+          if [ -n "$KENPOM_API_KEY" ]; then
+            Y=$(python3 -c "import datetime as d; t=d.date.today(); print(t.year + (1 if t.month >= 8 else 0))")
+            python3 kenpom/backfill.py "$KP" 0 "$Y" 2>&1 | tail -2 || echo "KenPom pull failed - using saved data"
+            P="$RUNNER_TEMP/kpub"; mkdir -p "$P"
+            if bash pipeline/vault.sh seal "$KP" "$P/data.enc"; then
+              cd "$P" && git init -q -b kenpom-data && git config user.name "cbb-data-bot" && git config user.email "actions@users.noreply.github.com" \
+                && git add -A && git commit -q -m "KenPom $(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+                && git push -f -q "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" kenpom-data && echo "kenpom-data updated"
+            fi
+          fi
+          echo "KP_DIR=$KP" >> "$GITHUB_ENV"
       - name: Build
         id: build
         run: |

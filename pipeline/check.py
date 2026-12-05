@@ -19,7 +19,10 @@ else:
     sg = m[m.label == "sigma_margin"].coef.astype(float)
     if not len(sg) or not 8 <= sg.iloc[0] <= 15: bad.append("sigma_margin")
     net = m[(m.target == "margin") & (m.type == "diff") & (m.col1 == "Net")].coef.astype(float)
-    if not len(net) or not 0.7 <= net.iloc[0] <= 1.2: bad.append("Net coefficient")
+    kp = m[(m.target == "margin") & (m.type == "diff") & (m.col1 == "KP")].coef.astype(float)
+    if len(kp):     # with KenPom terms (Dec 5 2026) our own rating shares the weight: Net ~0.2-0.3, KP ~0.3-0.5
+        if not len(net) or not 0.0 <= net.iloc[0] <= 1.2 or not 0.1 <= kp.iloc[0] <= 1.0: bad.append("Net/KP coefficients")
+    elif not len(net) or not 0.7 <= net.iloc[0] <= 1.2: bad.append("Net coefficient")
 d = json.load(open(f"{R}/meta.json")).get("data_through", "")
 if d0 and d < d0: bad.append(f"data_through went back {d0} -> {d}")
 l = sum(1 for _ in open(f"{R}/lines.csv"))
