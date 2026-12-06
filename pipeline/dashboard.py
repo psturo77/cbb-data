@@ -119,6 +119,12 @@ for i in range(-BACK, AHEAD + 1):
 T = teams.reset_index().sort_values("Net", ascending=False).reset_index(drop=True)
 team_rows = [dict(t=r.Team, rk=i + 1, net=round(r.Net, 2), hca=round(r.HCA, 2), o=round(r.AdjO, 1), d=round(r.AdjD, 1),
                   tp=round(r.AdjT, 1), gp=int(r.gp)) for i, r in T.iterrows()]
+# Dec 6 2026: records, conference, AP rank, per-game stats, schedule strength and KenPom for the Ratings tab's team details
+try:
+    from team_info import enrich
+    team_rows = enrich([dict(r) for r in team_rows], teams, SRC, IN, today, log=lambda *a: print(*a, file=sys.stderr))
+except Exception as e:
+    print(f"team info skipped: {type(e).__name__}: {e}", file=sys.stderr)
 json.dump({"teams": team_rows, "n": len(team_rows)}, open(f"{OUT}/board_teams.json", "w"), separators=(",", ":"))
 
 # ---------------------------------------------------------------- meta
