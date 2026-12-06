@@ -1,0 +1,61 @@
+first_seen,conf,team,player,number,opponent,game,initial,gameday
+2026-12-05T23:51:03Z,B10,USC,Alijah Arenas,0,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Rodney Rice,1,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,KJ Lewis,2,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Adonis Ratliff,3,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Isaac Bruns,4,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Jacob Cofie,5,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Christian Collins,7,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Jalen Cox,8,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Eric Reibe,12,Oregon,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,USC,Darius Ratliff,13,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Jadis Jones,20,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Joshua Hughes,22,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Aaron Hunkin-Claytor,30,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Onyeka Joe Agu,33,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Tajh Ariza,0,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Jerry Easter,1,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Jasper Johnson,2,USC,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,Oregon,Dwayne Aristode,3,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Fred Payne,4,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Tyrone Riley,5,USC,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,Oregon,Taylor Bol Bowen,7,USC,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,Oregon,Andrew Meadow,8,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Pharaoh Compton,9,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Seven Spurlock,11,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Malique Ewin,12,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Sean Stewart,13,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Rian Gonzales,15,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Luke Johnson,17,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Wei Lin,23,USC,2026-12-05,,Available
+2026-12-06T03:22:51Z,B10,Maryland,Austin Brown,1,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,DJ Wagner,2,Ohio State,2026-12-05,Questionable,
+2026-12-06T03:22:51Z,B10,Maryland,Andre Mills,7,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Kaden House,8,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Maban Jabriel,9,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Baba Oladotun,10,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,George Turkson,11,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Bishop Boswell,12,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Adama Tambedou,14,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Guillermo Del Pino,18,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Mike McNair,20,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Pharrel Payne,21,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Tomislav Buljan,23,Ohio State,2026-12-05,Questionable,
+2026-12-06T03:22:51Z,B10,Maryland,Alex K'Medehouto,24,Ohio State,2026-12-05,Out,
+2026-12-06T03:22:51Z,B10,Maryland,Robert Jennings,25,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Lukas Sotell,30,Ohio State,2026-12-05,Out,
+2026-12-06T03:22:51Z,B10,Ohio State,John Mobley,0,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Amare Bynum,1,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Curtis Givens,2,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Jimmie Williams,3,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Andrija Jelavic,4,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Anthony Thompson,6,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Ivan Njegovan,7,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Myles Herro,8,Maryland,2026-12-05,Questionable,
+2026-12-06T03:22:51Z,B10,Ohio State,Alex Smith,9,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Justin Pippen,10,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,LJ Smith,14,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Josh Ojianwuna,17,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Lee Aaliya,23,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Braylen Nash,55,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Vuk Lazarevic,88,Maryland,2026-12-05,Available,

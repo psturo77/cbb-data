@@ -1,0 +1,414 @@
+{
+ "updated": "2026-12-06T12:20:30Z",
+ "confs": {
+  "A10": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "ACC": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "B10": {
+   "n": 31,
+   "next": null,
+   "rows": [
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Austin Brown",
+     "Number": "1",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "DJ Wagner",
+     "Number": "2",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Questionable",
+     "Week": "2026-12-05",
+     "Status": "Questionable",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Andre Mills",
+     "Number": "7",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Kaden House",
+     "Number": "8",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Maban Jabriel",
+     "Number": "9",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Baba Oladotun",
+     "Number": "10",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "George Turkson",
+     "Number": "11",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Bishop Boswell",
+     "Number": "12",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Adama Tambedou",
+     "Number": "14",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Guillermo Del Pino",
+     "Number": "18",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Mike McNair",
+     "Number": "20",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Pharrel Payne",
+     "Number": "21",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Tomislav Buljan",
+     "Number": "23",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Questionable",
+     "Week": "2026-12-05",
+     "Status": "Questionable",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Alex K'Medehouto",
+     "Number": "24",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Out",
+     "Week": "2026-12-05",
+     "Status": "Out",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Robert Jennings",
+     "Number": "25",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Maryland",
+     "TeamDisplay": "Maryland",
+     "Player": "Lukas Sotell",
+     "Number": "30",
+     "Opponent": "Ohio St.",
+     "OpponentDisplay": "Ohio State",
+     "Initial": "Out",
+     "Week": "2026-12-05",
+     "Status": "Out",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "John Mobley",
+     "Number": "0",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Amare Bynum",
+     "Number": "1",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Curtis Givens",
+     "Number": "2",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Jimmie Williams",
+     "Number": "3",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Andrija Jelavic",
+     "Number": "4",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Anthony Thompson",
+     "Number": "6",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Ivan Njegovan",
+     "Number": "7",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Myles Herro",
+     "Number": "8",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Questionable",
+     "Week": "2026-12-05",
+     "Status": "Questionable",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Alex Smith",
+     "Number": "9",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Justin Pippen",
+     "Number": "10",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "LJ Smith",
+     "Number": "14",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Josh Ojianwuna",
+     "Number": "17",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Lee Aaliya",
+     "Number": "23",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Braylen Nash",
+     "Number": "55",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    },
+    {
+     "Team": "Ohio St.",
+     "TeamDisplay": "Ohio State",
+     "Player": "Vuk Lazarevic",
+     "Number": "88",
+     "Opponent": "Maryland",
+     "OpponentDisplay": "Maryland",
+     "Initial": "Available",
+     "Week": "2026-12-05",
+     "Status": "Available",
+     "ReportType": "Initial"
+    }
+   ]
+  },
+  "B12": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "BE": {
+   "n": 0,
+   "next": "2026-12-12",
+   "rows": []
+  },
+  "MVC": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  },
+  "SEC": {
+   "n": 0,
+   "next": null,
+   "rows": []
+  }
+ },
+ "notes": []
+}
