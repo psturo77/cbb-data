@@ -41,7 +41,7 @@ permissions:
 jobs:
   pull:
     runs-on: ubuntu-latest
-    timeout-minutes: 62
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v5
         with:
@@ -82,6 +82,23 @@ jobs:
           # chain: a scheduled-mode run starts the next one itself (GitHub's cron often starts runs 40+ min late or not at all);
           # it queues behind this run in the odds-pull concurrency group. Runs all night too (Nov 27 2026); cron + watchdog restart a broken chain.
           hm=$(( 10#$(TZ=America/New_York date +%H) * 60 + 10#$(TZ=America/New_York date +%M) ))
+          # Dec 7 2026: the run queued at 19:20 UTC died with startup_failure (GitHub Actions incident) and nothing restarted the loop
+          # for 6+ hours. So after queuing, watch the new run for ~4.5 min; if it fails to start or never appears, queue again (3 tries).
           if [ "$MODE" = "scheduled" ]; then
-            gh api -X POST "repos/$REPO/actions/workflows/odds-pull.yml/dispatches" -f ref=main -f "inputs[mode]=scheduled" && echo "next run queued" || echo "could not queue the next run"
+            for try in 1 2 3; do
+              t0=$(date -u -d '-10 sec' +%Y-%m-%dT%H:%M:%SZ)
+              if ! gh api -X POST "repos/$REPO/actions/workflows/odds-pull.yml/dispatches" -f ref=main -f "inputs[mode]=scheduled"; then
+                echo "could not queue the next run (try $try)"; sleep 30; continue
+              fi
+              echo "next run queued (try $try)"
+              st=unknown
+              for k in $(seq 1 14); do
+                sleep 20
+                st=$(gh api "repos/$REPO/actions/workflows/odds-pull.yml/runs?per_page=10" --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and .created_at >= \"$t0\")] | sort_by(.created_at) | last | if . == null then \"none\" else \"\(.status) \(.conclusion // \"\")\" end" 2>/dev/null) || st=unknown
+                case "$st" in "completed "*) break ;; esac
+              done
+              echo "next run: $st"
+              case "$st" in "completed "*|none) echo "next run did not start - queuing again"; continue ;; esac
+              break
+            done
           fi
