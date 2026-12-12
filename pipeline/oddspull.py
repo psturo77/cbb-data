@@ -145,7 +145,14 @@ for gid, r in prev.items():
     if gid not in out_games and r.get("seen") and pd.Timestamp(r["seen"]) > cut and r.get("start") and pd.Timestamp(r["start"]) > cut_start:
         # not in this pull: the books took the line down (or haven't re-posted it). Kept (see above), flagged gone so the board,
         # recs and alerts never price it as a bet (Nov 26 2026: a Washington @ Utah line from Nov 14 showed as a "5 books" bet for days)
-        c = dict(r); c.pop("opt", None); c.pop("q", None); c["gone"] = True; out_games[gid] = c
+        c = dict(r); c.pop("opt", None); c.pop("q", None); c["gone"] = True
+        # Dec 11 2026 (Peter): a game that has tipped keeps each book's last spread before tip-off, by book name (qn), for the
+        # board's "Spread at your books" table. Names, not indexes: the index list (books) changes from pull to pull.
+        if pd.Timestamp(r["start"]) <= now and r.get("q") and "qn" not in c:
+            pb = prev_doc.get("books", [])
+            nm = lambda q: [[x[0], x[1], pb[x[2]]] for x in q or [] if isinstance(x[2], int) and 0 <= x[2] < len(pb)]
+            c["qn"] = dict(sh=nm(r["q"].get("sh")), sa=nm(r["q"].get("sa")), seen=r.get("seen"))
+        out_games[gid] = c
 doc = dict(loaded=now.strftime("%Y-%m-%dT%H:%M:%SZ"), file="cloud pull", books=books,
            book=books[0] if len(books) == 1 else f"{len(books)} books",
            # keep books seen in earlier pulls too: since Nov 21 the pull asks only for your books + Pinnacle (1 credit instead of 3)
