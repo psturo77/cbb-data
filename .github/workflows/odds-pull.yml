@@ -66,7 +66,7 @@ jobs:
             echo "::group::cycle $i ($(TZ=America/New_York date +%H:%M) ET)"
             # cycle output goes to a file: this log is public, and model numbers / bet edges can't be shown publicly (Dec 5 2026)
             BUILD="${{ github.run_id }}$(printf %02d $i)" bash pipeline/odds_cycle.sh > /tmp/cycle.log 2>&1 || echo "cycle $i failed"
-            grep -E "^\{\"pulled_at|^published build|^cycle|failed$|^Traceback|^[A-Za-z]*Error|^vault:|^credit guard|^sent [0-9]+ line|^no new bets|^ntfy send failed" /tmp/cycle.log | head -15 || true
+            grep -E "^\{\"pulled_at|^published build|^cycle|failed$|^Traceback|^[A-Za-z]*Error|^vault:|^credit guard|^sent [0-9]+ line|^no new bets|^ntfy send failed|^books:" /tmp/cycle.log | head -15 || true
             echo "::endgroup::"
             [ "$MODE" != "scheduled" ] && break
             # every 2 min 3:30-7:30 PM ET (openers), every 3 min otherwise (~400 credits a day of the 20,000-a-month plan).

@@ -9,6 +9,17 @@ mkdir -p /tmp/raw/prop /tmp/bd /tmp/prev /tmp/db/board /tmp/db/slate /tmp/db/rec
 # previous state first: the pull asks for the books in state/prefs.json
 # (branches are encrypted since Dec 5 2026 - vault.sh opens them, or copies plain files from an older build)
 bash pipeline/vault.sh fetch odds-raw /tmp/prev || echo "vault: could not read the previous odds-raw state"
+# Dec 11 2026: state/prefs.json had lost its book list, so every pull asked for all books and alerts went out at books Peter
+# doesn't use. If the carried prefs have no books, use pipeline/books.json (his five) - it is then carried forward as before.
+python3 - <<'PY'
+import json, os
+p = "/tmp/prev/state/prefs.json"; os.makedirs(os.path.dirname(p), exist_ok=True)
+try: prefs = json.load(open(p)) or {}
+except Exception: prefs = {}
+if not (isinstance(prefs.get("books"), list) and prefs["books"]):
+    prefs["books"] = json.load(open("pipeline/books.json"))["books"]
+    json.dump(prefs, open(p, "w")); print("books: restored", ",".join(prefs["books"]))
+PY
 
 python3 - <<'PY'
 import os, json, urllib.request, urllib.error, datetime

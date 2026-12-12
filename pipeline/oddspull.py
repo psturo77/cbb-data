@@ -36,6 +36,9 @@ prefs = load(f"{DB}/board/prefs.json", {}) or {}
 prev_doc = load(f"{DB}/board/odds.json", {}) or {}
 prev = prev_doc.get("games", {})
 allow = set(prefs["books"]) if isinstance(prefs.get("books"), list) and prefs["books"] else None
+if allow is None:   # Dec 11 2026: never fall back to every book - use Peter's five (pipeline/books.json)
+    _bf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "books.json")
+    if os.path.exists(_bf): allow = set(json.load(open(_bf))["books"])
 
 def norm(s):
     s = str(s or "").lower().replace("&", "and"); s = re.sub(r"[.'’()]", "", s); s = re.sub(r"\bst\b", "state", s)

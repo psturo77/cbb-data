@@ -1,0 +1,4 @@
+{
+  "_note": "Peter's five sportsbooks (Odds API keys). The odds pull, board odds, recs and ntfy alerts only ever use these (plus Pinnacle as the market line, never as a bet). Used whenever state/prefs.json has no book list. Dec 11 2026.",
+  "books": ["betmgm", "draftkings", "fanatics", "fanduel", "williamhill_us"]
+}
