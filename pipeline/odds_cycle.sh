@@ -70,6 +70,28 @@ fi
 flag=""; [ "$MODE" = "manual" ] && flag="--manual"; [ "$MODE" = "quick" ] && flag="--light"
 if [ "$(cat /tmp/prev/state/digest_day.txt 2>/dev/null)" = "$today" ]; then flag="$flag --no-digest"; fi   # one morning summary a day
 python3 pipeline/odds_run.py /tmp/db /tmp/out --raw-dir=/tmp/raw $flag || echo "odds_run failed" > /tmp/out_failed
+# Dec 11 2026 (Peter): last check before anything is sent - an alert must name one of his books (state/prefs.json keys,
+# titles from pipeline/books.json). Also cleans the carried alert log, so the hourly copy task can't resend old alerts at other books.
+python3 - <<'PY'
+import json, os, re
+bk = json.load(open("pipeline/books.json"))
+try: keys = (json.load(open("/tmp/prev/state/prefs.json")) or {}).get("books") or bk["books"]
+except Exception: keys = bk["books"]
+ok = {bk["titles"].get(k, k) for k in keys}
+def fine(l):
+    m = re.search(r"\(([^()]+)\) - edge", l)
+    return not m or m.group(1) in ok
+f = "/tmp/out/alerts.txt"
+if os.path.exists(f):
+    L = open(f).readlines(); K = [l for l in L if fine(l)]
+    open(f, "w").writelines(K)
+    if len(K) < len(L): print(f"books: dropped {len(L) - len(K)} alert(s) at other books")
+p = "/tmp/prev/state/alert_log.json"
+if os.path.exists(p):
+    log = json.load(open(p))
+    for e in log: e["alerts"] = [l for l in e["alerts"] if fine(l)]
+    json.dump(log, open(p, "w"), indent=1)
+PY
 mkdir -p /tmp/raw/out /tmp/raw/state/rec /tmp/raw/state/prop
 cp -r /tmp/out/. /tmp/raw/out/ 2>/dev/null || true
 rm -f /tmp/raw/out/raw.json
