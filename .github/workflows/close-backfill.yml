@@ -1,0 +1,35 @@
+name: CBB pre-tip lines backfill
+# Dec 11 2026 (Peter): one-off (re-runnable) backfill of each book's last spread before tip-off for games already played,
+# from The Odds API's historical snapshots (10 credits per tip time). Writes closelines/close_backfill.json on main, which the
+# odds loop (oddspull.py) merges into board/close. Raw odds only: no model numbers, so nothing here is encrypted.
+on:
+  workflow_dispatch:
+    inputs:
+      max_calls:
+        description: "Most historical calls (10 credits each)"
+        default: "120"
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Backfill
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          DATA_KEY: ${{ secrets.DATA_KEY }}
+        run: |
+          pip install -q pandas
+          bash pipeline/vault.sh fetch board-data /tmp/bd
+          python3 pipeline/backfill_close.py "$ODDS_API_KEY" /tmp/bd closelines/close_backfill.json "${{ inputs.max_calls || 120 }}" 2>&1 | sed -E 's/apiKey=[^& ]+/apiKey=<key>/g'
+      - name: Commit
+        run: |
+          git config user.name cbb-data-bot; git config user.email cbb-data-bot@users.noreply.github.com
+          git add closelines/close_backfill.json
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -q -m "Pre-tip lines backfill"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

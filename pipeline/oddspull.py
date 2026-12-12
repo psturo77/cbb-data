@@ -89,7 +89,8 @@ books, seen_books, out_games, fresh, unmatched = [], {}, {}, set(), set()
 def bidx(t):
     if t not in books: books.append(t)
     return books.index(t)
-now = pd.Timestamp.now(tz="UTC"); matched = live = 0
+now = pd.Timestamp(os.environ["ODDS_NOW"]) if os.environ.get("ODDS_NOW") else pd.Timestamp.now(tz="UTC")   # ODDS_NOW: backfill_close.py replays old snapshots
+matched = live = 0
 for ev in raw:
     for bm in ev.get("bookmakers", []): seen_books[bm["key"]] = bm.get("title", bm["key"])
     h, a = team_for(ev["home_team"]), team_for(ev["away_team"])
@@ -153,6 +154,31 @@ for gid, r in prev.items():
             nm = lambda q: [[x[0], x[1], pb[x[2]]] for x in q or [] if isinstance(x[2], int) and 0 <= x[2] < len(pb)]
             c["qn"] = dict(sh=nm(r["q"].get("sh")), sa=nm(r["q"].get("sa")), seen=r.get("seen"))
         out_games[gid] = c
+# Dec 11 2026 (Peter): every book's last spread before tip-off, kept 8 days for the board's "Spread at your books" table
+# (board/close; the odds doc keeps a game only 36 h after tip). Taken from each tipped game's qn; games that tipped before this
+# existed come from closelines/close_backfill.json (backfill_close.py, The Odds API's historical snapshots).
+# {"books": [names], "g": {game id: {"s": start, "t": line time, "b": [[book index, home line, home price, away line, away price]]}}}
+def close_rows(qn):
+    rows = {}
+    for side, k in (("sh", 0), ("sa", 1)):
+        for L, P, bk in qn.get(side) or []:
+            r = rows.setdefault(bk, [None, None, None, None]); r[2 * k], r[2 * k + 1] = L, P
+    return rows
+prev_close = load(f"{DB}/board/close.json", {}) or {}
+CL = {}
+for src in (prev_close, load(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "closelines", "close_backfill.json"), {}) or {}):
+    nm = src.get("books", [])
+    for gid, e in (src.get("g") or {}).items():
+        if gid in CL or not e.get("s") or pd.Timestamp(e["s"]) < now - pd.Timedelta(days=8): continue
+        CL[gid] = dict(s=e["s"], t=e.get("t"), rows={nm[b[0]]: b[1:] for b in e.get("b", []) if 0 <= b[0] < len(nm)})
+for gid, r in out_games.items():
+    if gid not in CL and r.get("qn") and r.get("start"):
+        rows = close_rows(r["qn"])
+        if rows: CL[gid] = dict(s=r["start"], t=r["qn"].get("seen") or r.get("seen"), rows=rows)
+cbooks = sorted({b for e in CL.values() for b in e["rows"]})
+close_doc = dict(updated=now.strftime("%Y-%m-%dT%H:%M:%SZ"), books=cbooks,
+                 g={gid: dict(s=e["s"], t=e["t"], b=[[cbooks.index(b)] + v for b, v in sorted(e["rows"].items())]) for gid, e in CL.items()})
+json.dump(close_doc, open(os.path.join(os.path.dirname(os.path.abspath(OUT)), "board_close.json"), "w"), separators=(",", ":"))
 doc = dict(loaded=now.strftime("%Y-%m-%dT%H:%M:%SZ"), file="cloud pull", books=books,
            book=books[0] if len(books) == 1 else f"{len(books)} books",
            # keep books seen in earlier pulls too: since Nov 21 the pull asks only for your books + Pinnacle (1 credit instead of 3)

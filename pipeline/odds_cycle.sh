@@ -54,7 +54,7 @@ for n in meta players espn props teams; do [ -f /tmp/bd/board_$n.json ] && cp /t
 cp pipeline/teammap.json /tmp/db/board/teammap.json
 for f in /tmp/bd/slate_d*.json; do cp "$f" "/tmp/db/slate/$(basename "$f" | sed 's/^slate_//')"; done
 mkdir -p /tmp/prev/state/rec /tmp/prev/state/prop
-for n in alerts injuries odds prefs; do [ -f /tmp/prev/state/$n.json ] && cp /tmp/prev/state/$n.json /tmp/db/board/$n.json; done
+for n in alerts injuries odds prefs close; do [ -f /tmp/prev/state/$n.json ] && cp /tmp/prev/state/$n.json /tmp/db/board/$n.json; done
 cp /tmp/prev/state/rec/*.json /tmp/db/rec/ 2>/dev/null || true
 cp /tmp/prev/state/prop/*.json /tmp/db/prop/ 2>/dev/null || true
 echo "slates: $(ls /tmp/db/slate | wc -l), recs known: $(ls /tmp/db/rec | wc -l)"
@@ -108,7 +108,7 @@ cp /tmp/prev/state/rec/*.json /tmp/raw/state/rec/ 2>/dev/null || true
 cp /tmp/prev/state/prop/*.json /tmp/raw/state/prop/ 2>/dev/null || true
 cp /tmp/out/rec/*.json /tmp/raw/state/rec/ 2>/dev/null || true
 cp /tmp/out/prop/*.json /tmp/raw/state/prop/ 2>/dev/null || true
-for n in alerts injuries odds; do
+for n in alerts injuries odds close; do
   src=/tmp/out/board_$n.json; [ "$n" = "alerts" ] && src=/tmp/out/alerted.json
   if [ -f "$src" ]; then cp "$src" /tmp/raw/state/$n.json; elif [ -f /tmp/prev/state/$n.json ]; then cp /tmp/prev/state/$n.json /tmp/raw/state/; fi
 done

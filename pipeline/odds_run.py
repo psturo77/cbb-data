@@ -167,6 +167,7 @@ def pin(name, entry):
     return entry
 first = []
 if status["odds_ok"]: first.append(pin("odds", dict(op="set", collection="board", doc_id="odds", file_path=f"{OUT}/board_odds.json")))
+if status["odds_ok"] and os.path.exists(f"{OUT}/board_close.json"): first.append(pin("close", dict(op="set", collection="board", doc_id="close", file_path=f"{OUT}/board_close.json")))
 if os.path.exists(f"{OUT}/board_espn.json"): first.append(pin("espn", dict(op="set", collection="board", doc_id="espn", file_path=f"{OUT}/board_espn.json")))
 if not LIGHT and inj_file == f"{OUT}/board_injuries.json": first.append(pin("injuries", dict(op="set", collection="board", doc_id="injuries", file_path=inj_file)))
 if os.path.exists(f"{OUT}/board_scores.json"): first.append(pin("scores", dict(op="set", collection="board", doc_id="scores", file_path=f"{OUT}/board_scores.json")))
