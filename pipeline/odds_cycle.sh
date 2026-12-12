@@ -79,7 +79,7 @@ try: keys = (json.load(open("/tmp/prev/state/prefs.json")) or {}).get("books") o
 except Exception: keys = bk["books"]
 ok = {bk["titles"].get(k, k) for k in keys}
 def fine(l):
-    m = re.search(r"\(([^()]+)\) - edge", l)
+    m = re.search(r"\(((?:[^()]|\([^()]*\))+)\) - edge", l)   # a book name can hold parentheses: "Unibet (NL)"
     return not m or m.group(1) in ok
 f = "/tmp/out/alerts.txt"
 if os.path.exists(f):
