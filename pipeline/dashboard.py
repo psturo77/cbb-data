@@ -125,6 +125,12 @@ try:
     team_rows = enrich([dict(r) for r in team_rows], teams, SRC, IN, today, log=lambda *a: print(*a, file=sys.stderr))
 except Exception as e:
     print(f"team info skipped: {type(e).__name__}: {e}", file=sys.stderr)
+# Dec 11 2026: each team's model inputs, in their own doc (board/mx), so the board's Matchup calculator can price any two
+# teams with model.csv's terms (board_meta.terms) - same math as evaluate(). Rest days are left out: a made-up matchup
+# assumes equal rest. {"cols": [...], "t": {team: [value per col, null if missing]}}
+mx_cols = sorted({c for m in terms.itertuples() for c in (m.col1, m.col2, m.col3) if c and c != "LastGameSerial" and c in teams.columns})
+mx = {t: [round(float(teams.at[t, c]), 3) if pd.notna(teams.at[t, c]) else None for c in mx_cols] for t in teams.index}
+json.dump({"cols": mx_cols, "t": mx}, open(f"{OUT}/board_mx.json", "w"), separators=(",", ":"))
 json.dump({"teams": team_rows, "n": len(team_rows)}, open(f"{OUT}/board_teams.json", "w"), separators=(",", ":"))
 
 # ---------------------------------------------------------------- meta
