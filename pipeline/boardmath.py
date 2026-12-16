@@ -7,7 +7,9 @@ import pandas as pd
 # ESPN openers (4+ pt moves to the close); on clean openers early bets at 0.4 lost (-5.2% ROI, CLV +0.79).
 # openMiss 1.0 -> 0.5 (Dec 5 2026 audit; same on the board): live Miss-driven recs 24-31 (-21%, beat close 38%); clean-opener backtest
 # 2024-27: 1,191 bets +6.4%, beat close 67% vs 2,158 +5.2%, 58% at 1.0. Also matches the weight of official-report adjustments.
-W = dict(open=0.5, close=0.15, openEarly=0.15, closeEarly=0.0, tot=0.25, totEarly=0.2, openMiss=0.5)
+# open and openMiss 0.5 -> 0.25 (Dec 16 2026, Peter OK'd; same on the board): on the full live ledger the model's lean did not pay at
+# bettable lines (312 later-season spread recs: lean 2.4 pts, result -0.3 +/- 0.6 vs the market line; 5%+ edges at 0.5 went 51-72).
+W = dict(open=0.25, close=0.15, openEarly=0.15, closeEarly=0.0, tot=0.25, totEarly=0.2, openMiss=0.25)
 # openMiss (Nov 21 2026): the missing-players term (slate field pmiss) counts in full against early lines - the market prices only
 # ~40% of it by the close but results show all of it (2023-26 openers, edge 1.5+: 814-584 vs 393-292). Same as the board's W.
 CAP, CAP_TOT, MIN_EV = 6.0, 10.0, 0.02

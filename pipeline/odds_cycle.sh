@@ -3,12 +3,34 @@
 # Run from the repo root by .github/workflows/odds-pull.yml, which repeats it every 5-10 minutes inside one job.
 # env: DATA_KEY, ODDS_API_KEY, NTFY_TOPIC, NTFY_TEST (0/1), MODE (scheduled|manual|quick), PROPS_FORCE (0/1), BUILD (numeric build id), GH_TOKEN, REPO
 set -u
+ROOT=$PWD
 rm -rf /tmp/raw /tmp/bd /tmp/prev /tmp/db /tmp/out /tmp/out_failed /tmp/props_day.txt
 mkdir -p /tmp/raw/prop /tmp/bd /tmp/prev /tmp/db/board /tmp/db/slate /tmp/db/rec /tmp/db/prop
 
 # previous state first: the pull asks for the books in state/prefs.json
 # (branches are encrypted since Dec 5 2026 - vault.sh opens them, or copies plain files from an older build)
-bash pipeline/vault.sh fetch odds-raw /tmp/prev || echo "vault: could not read the previous odds-raw state"
+# Dec 16 2026: the state is the only live copy of the rec ledger, alert history and openers. On Dec 11 at 8:18 PM ET this fetch failed once,
+# the cycle carried on with an empty state and published it over the good one (548 recs lost, stop rule switched off). So: three tries,
+# and if the state still can't be read the cycle stops here and publishes nothing. The next cycle tries again.
+state_ok=0
+for try in 1 2 3; do
+  rm -rf /tmp/prev; mkdir -p /tmp/prev
+  if timeout 75 bash pipeline/vault.sh fetch odds-raw /tmp/prev && [ -s /tmp/prev/state/odds.json ] && ls /tmp/prev/state/rec/*.json >/dev/null 2>&1; then state_ok=1; break; fi
+  echo "vault: could not read the previous odds-raw state (try $try)"; sleep "${STATE_RETRY_WAIT:-10}"
+done
+if [ $state_ok = 0 ]; then
+  echo "vault: cycle skipped, nothing published"
+  [ -f /tmp/last_pull.json ] && cp /tmp/last_pull.json /tmp/raw/pull.json   # keeps the loop's credit guard from reading 0 credits
+  exit 0
+fi
+# second copy of the ledger on its own encrypted branch (ledger-backup): merged in on the first cycle of each run, rewritten after that
+# cycle publishes. ledger.py never drops a rec; the earliest version of a rec wins.
+backup=0
+if [ ! -f /tmp/ledger_backup_done ]; then
+  rm -rf /tmp/lb; mkdir -p /tmp/lb
+  if timeout 75 bash pipeline/vault.sh fetch ledger-backup /tmp/lb && python3 pipeline/ledger.py merge /tmp/lb/state /tmp/prev/state; then backup=1
+  else echo "vault: could not read ledger-backup (left as it is)"; fi
+fi
 # Dec 11 2026: state/prefs.json had lost its book list, so every pull asked for all books and alerts went out at books Peter
 # doesn't use. If the carried prefs have no books, use pipeline/books.json (his five) - it is then carried forward as before.
 python3 - <<'PY'
@@ -42,6 +64,8 @@ except Exception as e:
 json.dump(meta, open("/tmp/raw/pull.json", "w"))
 print(json.dumps(meta))
 PY
+
+cp /tmp/raw/pull.json /tmp/last_pull.json
 
 # official conference availability reports (public data, avail/avail_pull.py every 20 min) -> injuries.py (Dec 5 2026)
 rm -rf /tmp/avail; mkdir -p /tmp/avail
@@ -156,4 +180,18 @@ cd /tmp/pub
 git init -q -b odds-raw
 git config user.name "cbb-odds-bot"; git config user.email "actions@users.noreply.github.com"
 git add -A && git commit -q -m "Odds build $BUILD $(head -c 60 pull.json)"
-git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" odds-raw && echo "published build $BUILD"
+git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" odds-raw && echo "published build $BUILD" || exit 1
+
+# ledger-backup: once per run, only when the old backup was read above and the new one holds everything in it
+if [ $backup = 1 ]; then
+  cd "$ROOT" || exit 0
+  if python3 pipeline/ledger.py covers /tmp/raw/state /tmp/lb/state; then
+    rm -rf /tmp/lbsrc /tmp/lbpub; mkdir -p /tmp/lbsrc/state /tmp/lbpub
+    cp -r /tmp/raw/state/rec /tmp/raw/state/prop /tmp/lbsrc/state/
+    bash pipeline/vault.sh seal /tmp/lbsrc /tmp/lbpub/data.enc || { echo "vault: backup seal failed"; exit 0; }
+    cd /tmp/lbpub && git init -q -b ledger-backup && git config user.name "cbb-odds-bot" && git config user.email "actions@users.noreply.github.com" \
+      && git add -A && git commit -q -m "Ledger backup $BUILD" \
+      && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" ledger-backup && touch /tmp/ledger_backup_done && echo "vault: ledger backup saved"
+  fi
+fi
+exit 0
