@@ -22,6 +22,9 @@ args = [a for a in sys.argv[1:] if not a.startswith("--")]
 SLATES, META, ESPN, SEEN = args[0:4]
 MIN = float(args[4]) if len(args) > 4 else 0.05
 ODDS = args[5] if len(args) > 5 else None
+# Dec 17 2026 (Peter): the model is on a paper trial (claude/losing-review-dec16.md), so its alerts say PAPER and give a paper stake.
+# Set to False to go back to real-money wording; odds_cycle.sh takes the phone title from the same word.
+PAPER = True
 UNIT_USD = float(flags.get("--unit") or 20)       # dollars per unit (board/prefs unit)
 INJ = json.load(open(flags["--inj"])).get("games", {}) if flags.get("--inj") and os.path.exists(flags["--inj"]) else {}
 DIGEST = "--digest" in flags
@@ -75,9 +78,9 @@ for gid in set(espn) | set(ug):
         key = f"{gid}|{b['market']}|{b['side']}|{b['line']}"
         if key in seen and not DIGEST: continue
         off = f" - {b['off']:g} pts better than Pinnacle" if b.get("off") else ""
-        tag = "CAUTION " if warn else ""
+        tag = ("PAPER: " if PAPER else "") + ("CAUTION " if warn else "")
         lines.append((b["ev"], f"{tag}{name} {price(b['price'])} ({b.get('book') or o.get('book', 'ESPN')}) - edge {b['ev']:+.1%}, "
-                               f"{b['p']:.0%} to win, bet ${b['units'] * UNIT_USD:.0f} ({b['units']:.1f}u) - {matchup}{off}" + (f" - injury: {inj}" if inj else "")))
+                               f"{b['p']:.0%} to win, {'paper stake' if PAPER else 'bet'} ${b['units'] * UNIT_USD:.0f} ({b['units']:.1f}u) - {matchup}{off}" + (f" - injury: {inj}" if inj else "")))
         seen[key] = now.isoformat()
     if False and mine and o.get("opt") and not DIGEST:      # arb alerts off (spread bets over 5% only, Nov 10 2026)
         for x in arbs_for(o, books):

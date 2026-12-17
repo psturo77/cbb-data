@@ -164,7 +164,8 @@ lines = [l for l in lines if l]
 if os.environ.get("NTFY_TEST") == "1" and not lines:
     lines = ["Test: CBB spread alerts are connected. New 5%+ spread bets will arrive here."]
 if not lines: print("no new bets"); raise SystemExit(0)
-title = f"{len(lines)} new spread bet{'s' if len(lines) > 1 else ''} over 5%" if not lines[0].startswith("Test:") else "CBB alerts test"
+kind = "paper pick" if lines[0].startswith("PAPER: ") else "spread bet"   # PAPER switch is in alerts.py
+title = f"{len(lines)} new {kind}{'s' if len(lines) > 1 else ''} over 5%" if not lines[0].startswith("Test:") else "CBB alerts test"
 req = urllib.request.Request(f"https://ntfy.sh/{topic}", data="\n\n".join(lines[:8]).encode(), method="POST",
                              headers={"Title": title, "Priority": "high", "Tags": "basketball",
                                       "Click": "https://claude.ai/artifact/SgPtmedZ2wVPiYHaJoRNZh"})
