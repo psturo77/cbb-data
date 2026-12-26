@@ -1,0 +1,1539 @@
+first_seen,conf,team,player,number,opponent,game,initial,gameday
+2026-12-05T23:51:03Z,B10,USC,Alijah Arenas,0,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Rodney Rice,1,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,KJ Lewis,2,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Adonis Ratliff,3,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Isaac Bruns,4,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Jacob Cofie,5,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Christian Collins,7,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Jalen Cox,8,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Eric Reibe,12,Oregon,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,USC,Darius Ratliff,13,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Jadis Jones,20,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Joshua Hughes,22,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Aaron Hunkin-Claytor,30,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,USC,Onyeka Joe Agu,33,Oregon,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Tajh Ariza,0,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Jerry Easter,1,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Jasper Johnson,2,USC,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,Oregon,Dwayne Aristode,3,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Fred Payne,4,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Tyrone Riley,5,USC,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,Oregon,Taylor Bol Bowen,7,USC,2026-12-05,,Out
+2026-12-05T23:51:03Z,B10,Oregon,Andrew Meadow,8,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Pharaoh Compton,9,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Seven Spurlock,11,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Malique Ewin,12,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Sean Stewart,13,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Rian Gonzales,15,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Luke Johnson,17,USC,2026-12-05,,Available
+2026-12-05T23:51:03Z,B10,Oregon,Wei Lin,23,USC,2026-12-05,,Available
+2026-12-06T03:22:51Z,B10,Maryland,Austin Brown,1,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,DJ Wagner,2,Ohio State,2026-12-05,Questionable,
+2026-12-06T03:22:51Z,B10,Maryland,Andre Mills,7,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Kaden House,8,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Maban Jabriel,9,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Baba Oladotun,10,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,George Turkson,11,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Bishop Boswell,12,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Adama Tambedou,14,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Guillermo Del Pino,18,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Mike McNair,20,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Pharrel Payne,21,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Tomislav Buljan,23,Ohio State,2026-12-05,Questionable,
+2026-12-06T03:22:51Z,B10,Maryland,Alex K'Medehouto,24,Ohio State,2026-12-05,Out,
+2026-12-06T03:22:51Z,B10,Maryland,Robert Jennings,25,Ohio State,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Maryland,Lukas Sotell,30,Ohio State,2026-12-05,Out,
+2026-12-06T03:22:51Z,B10,Ohio State,John Mobley,0,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Amare Bynum,1,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Curtis Givens,2,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Jimmie Williams,3,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Andrija Jelavic,4,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Anthony Thompson,6,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Ivan Njegovan,7,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Myles Herro,8,Maryland,2026-12-05,Questionable,
+2026-12-06T03:22:51Z,B10,Ohio State,Alex Smith,9,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Justin Pippen,10,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,LJ Smith,14,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Josh Ojianwuna,17,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Lee Aaliya,23,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Braylen Nash,55,Maryland,2026-12-05,Available,
+2026-12-06T03:22:51Z,B10,Ohio State,Vuk Lazarevic,88,Maryland,2026-12-05,Available,
+2026-12-06T22:20:59Z,B10,Maryland,Austin Brown,1,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,DJ Wagner,2,Ohio State,2026-12-06,,Questionable
+2026-12-06T22:20:59Z,B10,Maryland,Andre Mills,7,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Kaden House,8,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Maban Jabriel,9,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Baba Oladotun,10,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,George Turkson,11,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Bishop Boswell,12,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Adama Tambedou,14,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Guillermo Del Pino,18,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Mike McNair,20,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Pharrel Payne,21,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Tomislav Buljan,23,Ohio State,2026-12-06,,Questionable
+2026-12-06T22:20:59Z,B10,Maryland,Alex K'Medehouto,24,Ohio State,2026-12-06,,Out
+2026-12-06T22:20:59Z,B10,Maryland,Robert Jennings,25,Ohio State,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Maryland,Lukas Sotell,30,Ohio State,2026-12-06,,Out
+2026-12-06T22:20:59Z,B10,Ohio State,John Mobley,0,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Amare Bynum,1,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Curtis Givens,2,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Jimmie Williams,3,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Andrija Jelavic,4,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Anthony Thompson,6,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Ivan Njegovan,7,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Myles Herro,8,Maryland,2026-12-06,,Questionable
+2026-12-06T22:20:59Z,B10,Ohio State,Alex Smith,9,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Justin Pippen,10,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,LJ Smith,14,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Josh Ojianwuna,17,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Lee Aaliya,23,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Braylen Nash,55,Maryland,2026-12-06,,Available
+2026-12-06T22:20:59Z,B10,Ohio State,Vuk Lazarevic,88,Maryland,2026-12-06,,Available
+2026-12-07T03:41:49Z,B10,Indiana,Trevor Manhertz,0,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Darren Harris,1,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Bryce Lindsay,2,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Jaeden Mustaf,3,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Sam Alexis,4,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Markus Burton,5,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Prince-Alexander Moody,8,Iowa,2026-12-06,Out,
+2026-12-07T03:41:49Z,B10,Indiana,Drew Snively,10,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Trent Sisley,11,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Justin Monden,12,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Jordan Rayford,14,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Clemens Sokolov,17,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Samet Yigitoglu,21,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Aiden Sherrell,22,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Vaughn Karvala,24,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Ian Stephens,30,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Indiana,Ben Winker,33,Iowa,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Ethan Harris,0,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Ty'reek Coleman,1,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Cam Manyawu,3,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Peyton McCollum,5,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Jaidyn Coon,6,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Cooper Koch,8,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Jacob Koch,10,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Kael Combs,11,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Trey Thompson,20,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Isaia Howard,23,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Tate Sage,24,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Trevin Jirak,27,Indiana,2026-12-06,Questionable,
+2026-12-07T03:41:49Z,B10,Iowa,Joey Matteoni,44,Indiana,2026-12-06,Available,
+2026-12-07T03:41:49Z,B10,Iowa,Andrew McKeever,45,Indiana,2026-12-06,Questionable,
+2026-12-08T04:17:03Z,B10,Indiana,Trevor Manhertz,0,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Darren Harris,1,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Bryce Lindsay,2,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Jaeden Mustaf,3,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Sam Alexis,4,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Markus Burton,5,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Prince-Alexander Moody,8,Iowa,2026-12-07,,Out
+2026-12-08T04:17:03Z,B10,Indiana,Drew Snively,10,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Trent Sisley,11,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Justin Monden,12,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Jordan Rayford,14,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Clemens Sokolov,17,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Samet Yigitoglu,21,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Aiden Sherrell,22,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Vaughn Karvala,24,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Ian Stephens,30,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Indiana,Ben Winker,33,Iowa,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Ethan Harris,0,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Ty'reek Coleman,1,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Cam Manyawu,3,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Peyton McCollum,5,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Jaidyn Coon,6,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Cooper Koch,8,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Jacob Koch,10,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Kael Combs,11,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Trey Thompson,20,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Isaia Howard,23,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Tate Sage,24,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Trevin Jirak,27,Indiana,2026-12-07,,Questionable
+2026-12-08T04:17:03Z,B10,Iowa,Joey Matteoni,44,Indiana,2026-12-07,,Available
+2026-12-08T04:17:03Z,B10,Iowa,Andrew McKeever,45,Indiana,2026-12-07,,Questionable
+2026-12-08T04:17:03Z,B10,Illinois,David Mirkovic,0,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Lincoln Williams,1,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Andrej Stojakovic,2,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Quentin McCoy,5,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Stefan Vaaks,7,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Blake Fagbemi,8,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Quentin Coleman,11,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Tomislav Ivisic,13,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Jake Davis,15,Minnesota,2026-12-07,Out,
+2026-12-08T04:17:03Z,B10,Illinois,Zavier Zens,22,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Lucas Morillo,23,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Landon Davis,27,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Jason Jakstys,31,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Ethan Brown,34,Minnesota,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Illinois,Zvonimir Ivisic,44,Minnesota,2026-12-07,Out,
+2026-12-08T04:17:03Z,B10,Minnesota,Kyan Evans,0,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Isaac Asuma,1,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Grayson Grove,2,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Bobby Durkin,3,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Malick Kordel,4,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Jaylen Crocker-Johnson,5,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Cedric Tomes,6,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Malachi Palmer,7,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Max Lorenson,8,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Kai Shinholster,9,Illinois,2026-12-07,Questionable,
+2026-12-08T04:17:03Z,B10,Minnesota,Cade Tyson,10,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Winters Grady,15,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Blake Nixon,21,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Nolan Groves,22,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Nolen Anderson,31,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Minnesota,Chadrack Mpoyi,55,Illinois,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Connor Essegian,0,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Colin Rice,4,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Braden Frager,5,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Will Cooper,6,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Kadyn Betts,7,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Taj DeGourville,8,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Leo Curtis,9,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Trevan Leonhardt,10,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Jacob Lanier,13,Penn State,2026-12-07,Out,
+2026-12-08T04:17:03Z,B10,Nebraska,Sam Orme,14,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Pryce Sandfort,21,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Cale Jacobsen,31,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Boden Kapke,33,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Damon Wilkinson,34,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Nebraska,Henry Burt,35,Penn State,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Jay Rodgers,1,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Ivan Jurić,3,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Dasonte Bowen,5,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Andy Gemao,7,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Roko Prkacin,8,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Grant Spacciapolli,9,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Josh Reed,10,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Francois Wibaut,11,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Reggie Grodin,12,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Thomas Allard,14,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Brant Byers,22,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Tim Oboh,33,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Roberts Blums,45,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Penn State,Aleksandar Zečević,77,Nebraska,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,C.J. Cox,0,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Antione West,1,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Luke Ertel,2,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Sam King,7,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Caden Pierce,8,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Jack Lusk,9,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Jacob Webber,11,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Daniel Jacobsen,12,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Jack Benter,14,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Omer Mayer,17,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Enzo Shahrvin,18,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Rivers Knight,21,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Gicarri Harris,24,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Jace Rayl,32,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Sinan Huan,33,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Purdue,Raleigh Burgess,34,Wisconsin,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Trey Autry,0,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Braeden Carrington,1,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Josh Manchester,2,Purdue,2026-12-07,Out,
+2026-12-08T04:17:03Z,B10,Wisconsin,LaTrevion Fenderson,3,Purdue,2026-12-07,Out,
+2026-12-08T04:17:03Z,B10,Wisconsin,Zach Kinziger,4,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Jack Janicki,5,Purdue,2026-12-07,Out,
+2026-12-08T04:17:03Z,B10,Wisconsin,Victory Onuetu,6,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Jackson Ball,9,Purdue,2026-12-07,Out,
+2026-12-08T04:17:03Z,B10,Wisconsin,Isaac Riddle,11,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Hayden Jones,13,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Owen Foxwell,15,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Austin Rapp,22,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Will Garlock,23,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Nolan Winter,31,Purdue,2026-12-07,Available,
+2026-12-08T04:17:03Z,B10,Wisconsin,Eian Elmer,55,Purdue,2026-12-07,Available,
+2026-12-09T01:28:04Z,B10,Illinois,David Mirkovic,0,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Lincoln Williams,1,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Andrej Stojakovic,2,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Quentin McCoy,5,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Stefan Vaaks,7,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Blake Fagbemi,8,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Quentin Coleman,11,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Tomislav Ivisic,13,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Jake Davis,15,Minnesota,2026-12-08,,Out
+2026-12-09T01:28:04Z,B10,Illinois,Zavier Zens,22,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Lucas Morillo,23,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Landon Davis,27,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Jason Jakstys,31,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Ethan Brown,34,Minnesota,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Illinois,Zvonimir Ivisic,44,Minnesota,2026-12-08,,Out
+2026-12-09T01:28:04Z,B10,Minnesota,Kyan Evans,0,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Isaac Asuma,1,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Grayson Grove,2,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Bobby Durkin,3,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Malick Kordel,4,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Jaylen Crocker-Johnson,5,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Cedric Tomes,6,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Malachi Palmer,7,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Max Lorenson,8,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Kai Shinholster,9,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Cade Tyson,10,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Winters Grady,15,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Blake Nixon,21,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Nolan Groves,22,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Nolen Anderson,31,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Minnesota,Chadrack Mpoyi,55,Illinois,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Connor Essegian,0,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Colin Rice,4,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Braden Frager,5,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Will Cooper,6,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Kadyn Betts,7,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Taj DeGourville,8,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Leo Curtis,9,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Trevan Leonhardt,10,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Jacob Lanier,13,Penn State,2026-12-08,,Out
+2026-12-09T01:28:04Z,B10,Nebraska,Sam Orme,14,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Pryce Sandfort,21,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Cale Jacobsen,31,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Boden Kapke,33,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Damon Wilkinson,34,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Nebraska,Henry Burt,35,Penn State,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Jay Rodgers,1,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Ivan Jurić,3,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Dasonte Bowen,5,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Andy Gemao,7,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Roko Prkacin,8,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Grant Spacciapolli,9,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Josh Reed,10,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Francois Wibaut,11,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Reggie Grodin,12,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Thomas Allard,14,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Brant Byers,22,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Tim Oboh,33,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Roberts Blums,45,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Penn State,Aleksandar Zečević,77,Nebraska,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,C.J. Cox,0,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Antione West,1,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Luke Ertel,2,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Sam King,7,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Caden Pierce,8,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Jack Lusk,9,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Jacob Webber,11,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Daniel Jacobsen,12,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Jack Benter,14,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Omer Mayer,17,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Enzo Shahrvin,18,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Rivers Knight,21,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Gicarri Harris,24,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Jace Rayl,32,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Sinan Huan,33,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Purdue,Raleigh Burgess,34,Wisconsin,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Trey Autry,0,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Braeden Carrington,1,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Josh Manchester,2,Purdue,2026-12-08,,Out
+2026-12-09T01:28:04Z,B10,Wisconsin,LaTrevion Fenderson,3,Purdue,2026-12-08,,Out
+2026-12-09T01:28:04Z,B10,Wisconsin,Zach Kinziger,4,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Jack Janicki,5,Purdue,2026-12-08,,Out
+2026-12-09T01:28:04Z,B10,Wisconsin,Victory Onuetu,6,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Jackson Ball,9,Purdue,2026-12-08,,Out
+2026-12-09T01:28:04Z,B10,Wisconsin,Isaac Riddle,11,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Hayden Jones,13,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Owen Foxwell,15,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Austin Rapp,22,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Will Garlock,23,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Nolan Winter,31,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Wisconsin,Eian Elmer,55,Purdue,2026-12-08,,Available
+2026-12-09T01:28:04Z,B10,Michigan,Ricky Liburd,0,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Trey McKenney,1,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Kenny Noland,2,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Elliot Cadeau,3,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Brandon McCoy,4,Rutgers,2026-12-08,Out,
+2026-12-09T01:28:04Z,B10,Michigan,Lincoln Cosby,5,Rutgers,2026-12-08,Out,
+2026-12-09T01:28:04Z,B10,Michigan,Howard Eisley,7,Rutgers,2026-12-08,Out,
+2026-12-09T01:28:04Z,B10,Michigan,Quinn Costello,8,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Marcus Moller,9,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Joseph Hartman,10,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Roddy Gayle,11,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Oscar Goodman,12,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,JP Estrella,13,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Malachi Brown,15,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Jalen Reed,19,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Harrison Hochberg,31,Rutgers,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan,Moustapha Thiam,52,Rutgers,2026-12-08,Questionable,
+2026-12-09T01:28:04Z,B10,Rutgers,Tariq Francis,0,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Jamichael Davis,1,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Lino Mark,2,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Kaden Powers,3,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Darin Smith,4,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Darren Buchanan,5,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Imahri Wooten,6,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,RaSheed Jones,7,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Will Sydnor,9,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Gevonte Ware,15,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Dorin Buca,22,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Martin Tonejc,23,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Max Fradkin,24,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Mervedi Miteo,27,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Rutgers,Christian Gurdak,32,Michigan,2026-12-08,Questionable,
+2026-12-09T01:28:04Z,B10,Rutgers,Diego Garavaglia,33,Michigan,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Julius Avent,0,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Jeremy Fears,1,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Kur Teng,2,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Cam Ward,3,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Jordan Scott,6,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Carlos Medlock,7,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Kaleb Glenn,8,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Ethan Taylor,10,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Matthew Watkins,20,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Jasiah Jervis,25,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Anton Bonke,34,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Jesse McCulloch,35,Maryland,2026-12-08,Out,
+2026-12-09T01:28:04Z,B10,Michigan State,Brennan Walton,40,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Colin Walton,43,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Michigan State,Coen Carr,55,Maryland,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Austin Brown,1,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,DJ Wagner,2,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Andre Mills,7,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Kaden House,8,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Maban Jabriel,9,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Baba Oladotun,10,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,George Turkson,11,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Bishop Boswell,12,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Adama Tambedou,14,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Guillermo Del Pino,18,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Mike McNair,20,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Pharrel Payne,21,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Tomislav Buljan,23,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Alex K'Medehouto,24,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Robert Jennings,25,Michigan State,2026-12-08,Available,
+2026-12-09T01:28:04Z,B10,Maryland,Lukas Sotell,30,Michigan State,2026-12-08,Out,
+2026-12-10T05:39:43Z,B10,Michigan,Ricky Liburd,0,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Trey McKenney,1,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Kenny Noland,2,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Elliot Cadeau,3,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Brandon McCoy,4,Rutgers,2026-12-09,,Out
+2026-12-10T05:39:43Z,B10,Michigan,Lincoln Cosby,5,Rutgers,2026-12-09,,Out
+2026-12-10T05:39:43Z,B10,Michigan,Howard Eisley,7,Rutgers,2026-12-09,,Out
+2026-12-10T05:39:43Z,B10,Michigan,Quinn Costello,8,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Marcus Moller,9,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Joseph Hartman,10,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Roddy Gayle,11,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Oscar Goodman,12,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,JP Estrella,13,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Malachi Brown,15,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Jalen Reed,19,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Harrison Hochberg,31,Rutgers,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan,Moustapha Thiam,52,Rutgers,2026-12-09,,Out
+2026-12-10T05:39:43Z,B10,Rutgers,Tariq Francis,0,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Jamichael Davis,1,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Lino Mark,2,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Kaden Powers,3,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Darin Smith,4,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Darren Buchanan,5,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Imahri Wooten,6,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,RaSheed Jones,7,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Will Sydnor,9,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Gevonte Ware,15,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Dorin Buca,22,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Martin Tonejc,23,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Max Fradkin,24,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Mervedi Miteo,27,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Rutgers,Christian Gurdak,32,Michigan,2026-12-09,,Out
+2026-12-10T05:39:43Z,B10,Rutgers,Diego Garavaglia,33,Michigan,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Julius Avent,0,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Jeremy Fears,1,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Kur Teng,2,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Cam Ward,3,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Jordan Scott,6,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Carlos Medlock,7,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Kaleb Glenn,8,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Ethan Taylor,10,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Matthew Watkins,20,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Jasiah Jervis,25,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Anton Bonke,34,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Jesse McCulloch,35,Maryland,2026-12-09,,Out
+2026-12-10T05:39:43Z,B10,Michigan State,Brennan Walton,40,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Colin Walton,43,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Michigan State,Coen Carr,55,Maryland,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Austin Brown,1,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,DJ Wagner,2,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Andre Mills,7,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Kaden House,8,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Maban Jabriel,9,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Baba Oladotun,10,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,George Turkson,11,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Bishop Boswell,12,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Adama Tambedou,14,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Guillermo Del Pino,18,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Mike McNair,20,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Pharrel Payne,21,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Tomislav Buljan,23,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Alex K'Medehouto,24,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Robert Jennings,25,Michigan State,2026-12-09,,Available
+2026-12-10T05:39:43Z,B10,Maryland,Lukas Sotell,30,Michigan State,2026-12-09,,Out
+2026-12-12T07:38:57Z,B10,Penn State,Jay Rodgers,1,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Ivan Jurić,3,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Dasonte Bowen,5,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Andy Gemao,7,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Roko Prkacin,8,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Grant Spacciapolli,9,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Josh Reed,10,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Francois Wibaut,11,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Reggie Grodin,12,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Thomas Allard,14,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Brant Byers,22,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Tim Oboh,33,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Roberts Blums,45,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Penn State,Aleksandar Zečević,77,Illinois,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,David Mirkovic,0,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Lincoln Williams,1,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Andrej Stojakovic,2,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Quentin McCoy,5,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Stefan Vaaks,7,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Blake Fagbemi,8,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Quentin Coleman,11,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Tomislav Ivisic,13,Penn State,2026-12-11,Questionable,
+2026-12-12T07:38:57Z,B10,Illinois,Jake Davis,15,Penn State,2026-12-11,Out,
+2026-12-12T07:38:57Z,B10,Illinois,Zavier Zens,22,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Lucas Morillo,23,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Landon Davis,27,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Jason Jakstys,31,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Ethan Brown,34,Penn State,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Illinois,Zvonimir Ivisic,44,Penn State,2026-12-11,Questionable,
+2026-12-12T07:38:57Z,B10,Northwestern,Dylan Williams,2,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Jake West,3,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,LA Pratt,4,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Aleksej Kostic,6,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Colin Smith,7,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Okku Federiko,8,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Jayden Hodge,11,Michigan,2026-12-11,Out,
+2026-12-12T07:38:57Z,B10,Northwestern,Ryan Soulis,12,Michigan,2026-12-11,Out,
+2026-12-12T07:38:57Z,B10,Northwestern,Phoenix Gill,13,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Symon Ghai,18,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Jack Karasinski,32,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Elijah Eschmeyer,42,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Northwestern,Angelo Ciaravino,44,Michigan,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Ricky Liburd,0,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Trey McKenney,1,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Kenny Noland,2,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Elliot Cadeau,3,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Brandon McCoy,4,Northwestern,2026-12-11,Out,
+2026-12-12T07:38:57Z,B10,Michigan,Lincoln Cosby,5,Northwestern,2026-12-11,Out,
+2026-12-12T07:38:57Z,B10,Michigan,Howard Eisley,7,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Quinn Costello,8,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Marcus Moller,9,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Joseph Hartman,10,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Roddy Gayle,11,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Oscar Goodman,12,Northwestern,2026-12-11,Questionable,
+2026-12-12T07:38:57Z,B10,Michigan,JP Estrella,13,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Malachi Brown,15,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Jalen Reed,19,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Harrison Hochberg,31,Northwestern,2026-12-11,Available,
+2026-12-12T07:38:57Z,B10,Michigan,Moustapha Thiam,52,Northwestern,2026-12-11,Questionable,
+2026-12-13T05:55:30Z,B10,Penn State,Jay Rodgers,1,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Ivan Jurić,3,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Dasonte Bowen,5,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Andy Gemao,7,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Roko Prkacin,8,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Grant Spacciapolli,9,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Josh Reed,10,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Francois Wibaut,11,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Reggie Grodin,12,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Thomas Allard,14,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Brant Byers,22,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Tim Oboh,33,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Roberts Blums,45,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Penn State,Aleksandar Zečević,77,Illinois,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,David Mirkovic,0,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Lincoln Williams,1,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Andrej Stojakovic,2,Penn State,2026-12-12,,Questionable
+2026-12-13T05:55:30Z,B10,Illinois,Quentin McCoy,5,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Stefan Vaaks,7,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Blake Fagbemi,8,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Quentin Coleman,11,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Tomislav Ivisic,13,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Jake Davis,15,Penn State,2026-12-12,,Out
+2026-12-13T05:55:30Z,B10,Illinois,Zavier Zens,22,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Lucas Morillo,23,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Landon Davis,27,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Jason Jakstys,31,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Ethan Brown,34,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Illinois,Zvonimir Ivisic,44,Penn State,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Dylan Williams,2,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Jake West,3,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,LA Pratt,4,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Aleksej Kostic,6,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Colin Smith,7,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Okku Federiko,8,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Jayden Hodge,11,Michigan,2026-12-12,,Out
+2026-12-13T05:55:30Z,B10,Northwestern,Ryan Soulis,12,Michigan,2026-12-12,,Out
+2026-12-13T05:55:30Z,B10,Northwestern,Phoenix Gill,13,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Symon Ghai,18,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Jack Karasinski,32,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Elijah Eschmeyer,42,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Northwestern,Angelo Ciaravino,44,Michigan,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Ricky Liburd,0,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Trey McKenney,1,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Kenny Noland,2,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Elliot Cadeau,3,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Brandon McCoy,4,Northwestern,2026-12-12,,Out
+2026-12-13T05:55:30Z,B10,Michigan,Lincoln Cosby,5,Northwestern,2026-12-12,,Out
+2026-12-13T05:55:30Z,B10,Michigan,Howard Eisley,7,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Quinn Costello,8,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Marcus Moller,9,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Joseph Hartman,10,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Roddy Gayle,11,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Oscar Goodman,12,Northwestern,2026-12-12,,Questionable
+2026-12-13T05:55:30Z,B10,Michigan,JP Estrella,13,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Malachi Brown,15,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Jalen Reed,19,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Harrison Hochberg,31,Northwestern,2026-12-12,,Available
+2026-12-13T05:55:30Z,B10,Michigan,Moustapha Thiam,52,Northwestern,2026-12-12,,Questionable
+2026-12-13T05:55:30Z,B10,UCLA,Trent Perry,0,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Xavier Booker,1,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Javonte Floyd,2,Washington,2026-12-12,Out,
+2026-12-13T05:55:30Z,B10,UCLA,Eric Dailey,3,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Jaylen Petty,4,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Brandon Williams,5,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Gunars Grinvalds,6,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Joe Philon,7,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Eric Freeny,8,Washington,2026-12-12,Out,
+2026-12-13T05:55:30Z,B10,UCLA,Markell Alston,10,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Sergej Macura,12,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Jordan Hougeban,13,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Nikola Kusturica,17,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Azavier Robinson,23,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,UCLA,Filip Jovic,38,Washington,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Ryan Beasley,0,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Lat Ford,1,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,BJ Roy,3,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Jasir Rencher,4,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Parker Friedrichsen,5,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Tristan Devers,6,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,LeJuan Watts,8,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Wesley Yates,9,UCLA,2026-12-12,Questionable,
+2026-12-13T05:55:30Z,B10,Washington,Steele Venters,11,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Tayshawn Comer,12,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Harun Zrno,13,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Mady Traore,14,UCLA,2026-12-12,Out,
+2026-12-13T05:55:30Z,B10,Washington,Wini  Silva Braga,15,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Lathan Sommerville,24,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,B10,Washington,Nikola Dzepina,33,UCLA,2026-12-12,Available,
+2026-12-13T05:55:30Z,BE,Butler,Herly Brutus,0,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Jalen Jackson,1,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Jordan Ellerbee,2,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Ethan McComb,3,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Baron Walker,4,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Christian Moore,5,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Samis Calderon,6,Providence,2026-12-12,,Questionable
+2026-12-13T05:55:30Z,BE,Butler,Eduardo Klafke,8,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Marko Maric,11,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Samu Adler,12,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Drayton Jones,13,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Asim Djulovic,33,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Bryson Cardinal,35,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Kevin Ndzie,39,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Butler,Treyson Anderson,44,Providence,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Ryan Sabol,2,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Javon Bardwell,3,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Clyde Walters,4,Butler,2026-12-12,,Out
+2026-12-13T05:55:30Z,BE,Providence,John Jackson,6,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Arrinten Page,7,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Gavin Hightower,9,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Jacob Bannarbie,10,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Ryan Mela,11,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Leonardo Marangon,13,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Samson Aletan,20,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Miles Byrd,21,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Devin Vanterpool,22,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Malik Mack,24,Butler,2026-12-12,,Available
+2026-12-13T05:55:30Z,BE,Providence,Elijah Saunders,45,Butler,2026-12-12,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Trent Perry,0,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Xavier Booker,1,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Javonte Floyd,2,Washington,2026-12-13,,Out
+2026-12-14T09:36:49Z,B10,UCLA,Eric Dailey,3,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Jaylen Petty,4,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Brandon Williams,5,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Gunars Grinvalds,6,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Joe Philon,7,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Eric Freeny,8,Washington,2026-12-13,,Out
+2026-12-14T09:36:49Z,B10,UCLA,Markell Alston,10,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Sergej Macura,12,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Jordan Hougeban,13,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Nikola Kusturica,17,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Azavier Robinson,23,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,UCLA,Filip Jovic,38,Washington,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Ryan Beasley,0,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Lat Ford,1,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,BJ Roy,3,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Jasir Rencher,4,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Parker Friedrichsen,5,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Tristan Devers,6,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,LeJuan Watts,8,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Wesley Yates,9,UCLA,2026-12-13,,Questionable
+2026-12-14T09:36:49Z,B10,Washington,Steele Venters,11,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Tayshawn Comer,12,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Harun Zrno,13,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Mady Traore,14,UCLA,2026-12-13,,Out
+2026-12-14T09:36:49Z,B10,Washington,Wini  Silva Braga,15,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Lathan Sommerville,24,UCLA,2026-12-13,,Available
+2026-12-14T09:36:49Z,B10,Washington,Nikola Dzepina,33,UCLA,2026-12-13,,Available
+2026-12-15T11:58:15Z,MVC,Indiana State,DeShawn Denson,0,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,EJ McQuillan,1,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Meechie White,2,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,EJ Hazelett,3,UIC,2026-12-14,Doubtful,
+2026-12-15T11:58:15Z,MVC,Indiana State,Chance Puryear,5,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Karmani Gregory,7,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Duce Paschal,9,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Kingston Land,11,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Greyson Pritzl,12,UIC,2026-12-14,Out,
+2026-12-15T11:58:15Z,MVC,Indiana State,Maguire Mitchell,13,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Aleksa Vlajic,15,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Martin Kaupanger,21,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Ian Thomas,23,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Kade Speckman,32,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Jackson Cooper,35,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Indiana State,Alessio Calamita,45,UIC,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Ahmad Henderson,0,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Jayce Nathaniel,1,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Elijah Garrett,2,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Asa Thomas,3,Indiana State,2026-12-14,Out,
+2026-12-15T11:58:15Z,MVC,UIC,Nano Barrantes,4,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Rashund Washington,5,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,DJ Hudson,6,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Mario Wooden,8,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Lucas Scroggins,10,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Rocco Pagliocca,13,Indiana State,2026-12-14,Out,
+2026-12-15T11:58:15Z,MVC,UIC,Andy Johnson,14,Indiana State,2026-12-14,Out,
+2026-12-15T11:58:15Z,MVC,UIC,Dikembe Shaw,18,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Mekhi Lowery,22,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Gabe Cupps,23,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,UIC,Benny Gealer,55,Indiana State,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Dothan Ijadimbola,0,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Owen Larson,1,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Griffen Goodbary,2,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Dre Kindell,3,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Jon Carroll,4,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Justin Burns,6,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Gio Quiles,7,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Eli Shetlar,10,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,LJ Rush,11,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Mason Matulis,13,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Bryson Bahl,20,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Andrew Alia,21,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Drake,Miles Flemons,22,Evansville,2026-12-14,Out,
+2026-12-15T11:58:15Z,MVC,Drake,Gabe Oldham,32,Evansville,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Bryce Quinet,0,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Makuei Riek,1,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Rafayel Masumyan,3,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Luke Ellspermann,4,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Junior Kemm,5,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,David Nejezchleb,6,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Yannick Pinas,7,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Jake Genschaw,8,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Max Langenfeld,9,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,James Dyson-Merwe,13,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,AJ Casey,23,Drake,2026-12-14,Questionable,
+2026-12-15T11:58:15Z,MVC,Evansville,Caden Symons,24,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Bryce Renn,32,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Aaron Gutman,33,Drake,2026-12-14,Available,
+2026-12-15T11:58:15Z,MVC,Evansville,Gustav Winther,96,Drake,2026-12-14,Available,
+2026-12-16T07:21:59Z,MVC,Indiana State,DeShawn Denson,0,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,EJ McQuillan,1,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Meechie White,2,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,EJ Hazelett,3,UIC,2026-12-15,,Out
+2026-12-16T07:21:59Z,MVC,Indiana State,Chance Puryear,5,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Karmani Gregory,7,UIC,2026-12-15,,Game Time Decision
+2026-12-16T07:21:59Z,MVC,Indiana State,Duce Paschal,9,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Kingston Land,11,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Greyson Pritzl,12,UIC,2026-12-15,,Out
+2026-12-16T07:21:59Z,MVC,Indiana State,Maguire Mitchell,13,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Aleksa Vlajic,15,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Martin Kaupanger,21,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Ian Thomas,23,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Kade Speckman,32,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Jackson Cooper,35,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Indiana State,Alessio Calamita,45,UIC,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Ahmad Henderson,0,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Jayce Nathaniel,1,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Elijah Garrett,2,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Asa Thomas,3,Indiana State,2026-12-15,,Out
+2026-12-16T07:21:59Z,MVC,UIC,Nano Barrantes,4,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Rashund Washington,5,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,DJ Hudson,6,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Mario Wooden,8,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Lucas Scroggins,10,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Rocco Pagliocca,13,Indiana State,2026-12-15,,Out
+2026-12-16T07:21:59Z,MVC,UIC,Andy Johnson,14,Indiana State,2026-12-15,,Out
+2026-12-16T07:21:59Z,MVC,UIC,Dikembe Shaw,18,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Mekhi Lowery,22,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Gabe Cupps,23,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,UIC,Benny Gealer,55,Indiana State,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Dothan Ijadimbola,0,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Owen Larson,1,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Griffen Goodbary,2,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Dre Kindell,3,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Jon Carroll,4,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Justin Burns,6,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Gio Quiles,7,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Eli Shetlar,10,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,LJ Rush,11,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Mason Matulis,13,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Bryson Bahl,20,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Andrew Alia,21,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Drake,Miles Flemons,22,Evansville,2026-12-15,,Out
+2026-12-16T07:21:59Z,MVC,Drake,Gabe Oldham,32,Evansville,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Bryce Quinet,0,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Makuei Riek,1,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Rafayel Masumyan,3,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Luke Ellspermann,4,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Junior Kemm,5,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,David Nejezchleb,6,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Yannick Pinas,7,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Jake Genschaw,8,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Max Langenfeld,9,Drake,2026-12-15,,Game Time Decision
+2026-12-16T07:21:59Z,MVC,Evansville,James Dyson-Merwe,13,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,AJ Casey,23,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Caden Symons,24,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Bryce Renn,32,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Aaron Gutman,33,Drake,2026-12-15,,Available
+2026-12-16T07:21:59Z,MVC,Evansville,Gustav Winther,96,Drake,2026-12-15,,Available
+2026-12-17T09:38:57Z,MVC,Illinois State,Noah Cleveland,0,Murray State,2026-12-16,Probable,
+2026-12-17T09:38:57Z,MVC,Illinois State,Deng Garang,1,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Isaac Ericksen,2,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Mason Klabo,3,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Leyton Wolf,4,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Demarion Burch,5,Murray State,2026-12-16,Out,
+2026-12-17T09:38:57Z,MVC,Illinois State,Malik Messina-Moore,9,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Johnny Kinziger,11,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Matthew Szafoni,12,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Ty Blake,13,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Nick Allen,15,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Zaxton King,24,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Jordan Williams,25,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Louie Semona,33,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Illinois State,Chase Walker,35,Murray State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Kaden Magwood,0,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Mathis Courbon,2,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Mark Padjen,4,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Christian Jones,6,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Ben Shtolzberg,7,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Talis Soulhac,8,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Pavle Nikolic,9,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Brigham Rogers,11,Illinois State,2026-12-16,Questionable,
+2026-12-17T09:38:57Z,MVC,Murray State,Navon Shabazz,13,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Lachlan Crate,14,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Jonas Boulefaa,16,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Shon Tupuola,23,Illinois State,2026-12-16,Out,
+2026-12-17T09:38:57Z,MVC,Murray State,Dillon Butler,25,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Brayden Shorter,34,Illinois State,2026-12-16,Available,
+2026-12-17T09:38:57Z,MVC,Murray State,Roman Domon,77,Illinois State,2026-12-16,Available,
+2026-12-17T23:07:28Z,MVC,Illinois State,Noah Cleveland,0,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Deng Garang,1,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Isaac Ericksen,2,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Mason Klabo,3,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Leyton Wolf,4,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Demarion Burch,5,Murray State,2026-12-17,,Out
+2026-12-17T23:07:28Z,MVC,Illinois State,Malik Messina-Moore,9,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Johnny Kinziger,11,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Matthew Szafoni,12,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Ty Blake,13,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Nick Allen,15,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Zaxton King,24,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Jordan Williams,25,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Louie Semona,33,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Illinois State,Chase Walker,35,Murray State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Kaden Magwood,0,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Mathis Courbon,2,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Mark Padjen,4,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Christian Jones,6,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Ben Shtolzberg,7,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Talis Soulhac,8,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Pavle Nikolic,9,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Brigham Rogers,11,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Navon Shabazz,13,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Lachlan Crate,14,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Jonas Boulefaa,16,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Shon Tupuola,23,Illinois State,2026-12-17,,Out
+2026-12-17T23:07:28Z,MVC,Murray State,Dillon Butler,25,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Brayden Shorter,34,Illinois State,2026-12-17,,Available
+2026-12-17T23:07:28Z,MVC,Murray State,Roman Domon,77,Illinois State,2026-12-17,,Available
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Redek Born,0,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Greyson Uelmen,1,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Geon Hutchins,2,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Tate McCubbin,3,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Jaydon Kimbrough,5,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Jules Isebaert,7,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Carson Vis,8,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Levi Valdo,9,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Cade Courbat,15,Southern Illinois,2026-12-17,Out,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Kyle Pock,22,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Jalen Wilson,24,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Isaiah Johnson-Arigu,31,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Will Gerdes,32,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Northern Iowa,Ian Smikle,35,Southern Illinois,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Jeremiah Jackson,0,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Jalen Haynes,1,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Daniel Pauliukonis,4,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Pietro Ranieri,5,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Damien Mayo,10,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Luke Walsh,14,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Caden Hawkins,21,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Jaxson Fugate,23,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Luke Susko,24,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Donovan Hill,30,Northern Iowa,2026-12-17,Out,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Jaheem Webber,33,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Max Pikaar,35,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Ty Laur,50,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Southern Illinois,Brock McClure,88,Northern Iowa,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Ethan Sage,0,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Matthew Zobrist,1,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Jack Smiley,2,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Isaiah West,3,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Aleksa Ristic,4,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Eoin Dillon,5,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Eli Brown,8,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Vincent Neugebauer,9,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Jabez Jenkins,10,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Kayden Fish,11,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Cooper Haynes,13,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Cooper Knowles,22,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Charlie Gersmehl,23,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Belmont,Graydon Lemke,33,Bradley,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Noah Williams,0,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Dietrich Richardson,1,Belmont,2026-12-17,Questionable,
+2026-12-18T08:35:50Z,MVC,Bradley,Kyle Grill,2,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Xander Alarie,3,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Ben Thornbrue,4,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Jackson Seastrunk,5,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Max Gaspa,6,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Dimitrije Pavlovic,8,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Timoty van der Knaap,10,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Gustavo Guimaraes,17,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Josh Ibukunoluwa,19,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Trevon Payton,20,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Gus Rugaard,23,Belmont,2026-12-17,Available,
+2026-12-18T08:35:50Z,MVC,Bradley,Race Kowalczyk,24,Belmont,2026-12-17,Exempt,
+2026-12-18T08:35:50Z,MVC,Bradley,Georgi Gerganov,77,Belmont,2026-12-17,Out,
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Redek Born,0,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Greyson Uelmen,1,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Geon Hutchins,2,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Tate McCubbin,3,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Jaydon Kimbrough,5,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Jules Isebaert,7,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Carson Vis,8,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Levi Valdo,9,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Cade Courbat,15,Southern Illinois,2026-12-18,,Out
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Kyle Pock,22,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Jalen Wilson,24,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Isaiah Johnson-Arigu,31,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Will Gerdes,32,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Northern Iowa,Ian Smikle,35,Southern Illinois,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Jeremiah Jackson,0,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Jalen Haynes,1,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Daniel Pauliukonis,4,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Pietro Ranieri,5,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Damien Mayo,10,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Luke Walsh,14,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Caden Hawkins,21,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Jaxson Fugate,23,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Luke Susko,24,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Donovan Hill,30,Northern Iowa,2026-12-18,,Out
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Jaheem Webber,33,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Max Pikaar,35,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Ty Laur,50,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Southern Illinois,Brock McClure,88,Northern Iowa,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Ethan Sage,0,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Matthew Zobrist,1,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Jack Smiley,2,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Isaiah West,3,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Aleksa Ristic,4,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Eoin Dillon,5,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Eli Brown,8,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Vincent Neugebauer,9,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Jabez Jenkins,10,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Kayden Fish,11,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Cooper Haynes,13,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Cooper Knowles,22,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Charlie Gersmehl,23,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Belmont,Graydon Lemke,33,Bradley,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Noah Williams,0,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Dietrich Richardson,1,Belmont,2026-12-18,,Out
+2026-12-18T23:08:24Z,MVC,Bradley,Kyle Grill,2,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Xander Alarie,3,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Ben Thornbrue,4,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Jackson Seastrunk,5,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Max Gaspa,6,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Dimitrije Pavlovic,8,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Timoty van der Knaap,10,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Gustavo Guimaraes,17,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Josh Ibukunoluwa,19,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Trevon Payton,20,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Gus Rugaard,23,Belmont,2026-12-18,,Available
+2026-12-18T23:08:24Z,MVC,Bradley,Race Kowalczyk,24,Belmont,2026-12-18,,Exempt
+2026-12-18T23:08:24Z,MVC,Bradley,Georgi Gerganov,77,Belmont,2026-12-18,,Out
+2026-12-19T02:03:41Z,MVC,Murray State,Kaden Magwood,0,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Mathis Courbon,2,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Mark Padjen,4,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Christian Jones,6,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Ben Shtolzberg,7,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Talis Soulhac,8,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Pavle Nikolic,9,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Brigham Rogers,11,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Navon Shabazz,13,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Lachlan Crate,14,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Jonas Boulefaa,16,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Shon Tupuola,23,Indiana State,2026-12-18,Out,
+2026-12-19T02:03:41Z,MVC,Murray State,Dillon Butler,25,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Brayden Shorter,34,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Murray State,Roman Domon,77,Indiana State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,DeShawn Denson,0,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,EJ McQuillan,1,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Meechie White,2,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,EJ Hazelett,3,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Chance Puryear,5,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Karmani Gregory,7,Murray State,2026-12-18,Out,
+2026-12-19T02:03:41Z,MVC,Indiana State,Duce Paschal,9,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Kingston Land,11,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Greyson Pritzl,12,Murray State,2026-12-18,Out,
+2026-12-19T02:03:41Z,MVC,Indiana State,Maguire Mitchell,13,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Aleksa Vlajic,15,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Martin Kaupanger,21,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Ian Thomas,23,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Kade Speckman,32,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Jackson Cooper,35,Murray State,2026-12-18,Available,
+2026-12-19T02:03:41Z,MVC,Indiana State,Alessio Calamita,45,Murray State,2026-12-18,Available,
+2026-12-19T19:04:30Z,BE,Seton Hall,Del Jones,0,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Trey Parker,1,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Kareem Thomas,2,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Simeon Wilcher,4,Georgetown,2026-12-19,,Out
+2026-12-19T19:04:30Z,BE,Seton Hall,Rodney Brown,6,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Darien Moore,7,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Terry Copeland,9,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Theo Airhienbuwa,14,Georgetown,2026-12-19,,Out
+2026-12-19T19:04:30Z,BE,Seton Hall,Mayar Wol,15,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Mihailo Petrovic,17,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Elijah Fisher,21,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Devin Williams,22,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Roddie Anderson,23,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Ilay Dolinski,26,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Seton Hall,Abdulai Fanta Kabba,77,Georgetown,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Athan Olivier,1,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Justin Caldwell,2,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Vince Iwuchukwu,3,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Caleb Williams,4,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Vyctorius Miller,5,Seton Hall,2026-12-19,,Out
+2026-12-19T19:04:30Z,BE,Georgetown,Josiah Parker,7,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Mason Moses,8,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Elmarko Jackson,9,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Chol Machot,11,Seton Hall,2026-12-19,,Questionable
+2026-12-19T19:04:30Z,BE,Georgetown,Seal Diouf,14,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Jaland Lowe,15,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Gabriel Landeira,22,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Pedro Pastre,25,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Michael Van Raaphorst,30,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,BE,Georgetown,Kayvaun Mulready,45,Seton Hall,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Kaden Magwood,0,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Mathis Courbon,2,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Mark Padjen,4,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Christian Jones,6,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Ben Shtolzberg,7,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Talis Soulhac,8,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Pavle Nikolic,9,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Brigham Rogers,11,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Navon Shabazz,13,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Lachlan Crate,14,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Jonas Boulefaa,16,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Shon Tupuola,23,Indiana State,2026-12-19,,Out
+2026-12-19T19:04:30Z,MVC,Murray State,Dillon Butler,25,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Brayden Shorter,34,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Murray State,Roman Domon,77,Indiana State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,DeShawn Denson,0,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,EJ McQuillan,1,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Meechie White,2,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,EJ Hazelett,3,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Chance Puryear,5,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Karmani Gregory,7,Murray State,2026-12-19,,Out
+2026-12-19T19:04:30Z,MVC,Indiana State,Duce Paschal,9,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Kingston Land,11,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Greyson Pritzl,12,Murray State,2026-12-19,,Out
+2026-12-19T19:04:30Z,MVC,Indiana State,Maguire Mitchell,13,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Aleksa Vlajic,15,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Martin Kaupanger,21,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Ian Thomas,23,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Kade Speckman,32,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Jackson Cooper,35,Murray State,2026-12-19,,Available
+2026-12-19T19:04:30Z,MVC,Indiana State,Alessio Calamita,45,Murray State,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Gabriel Pozzato,0,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Mike Nwoko,1,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Kalek House,2,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Tru Washington,3,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Filip Borovicanin,4,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Harrison Aligbe,6,Marquette,2026-12-19,,Out
+2026-12-19T22:02:07Z,BE,Xavier,Asher Elson,7,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Rolyns Aligbe,8,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Ruben Dominguez,9,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Chance Westry,11,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Braden Appelhans,12,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Kason Westphal,15,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Nikos Chitikoudis,16,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Gedeon Basson,17,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Henry Thole,20,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Jovan Milicevic,24,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Xavier,Michael Wolf,25,Marquette,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Nigel James,0,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Nash Walker,1,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Colin Porter,2,Xavier,2026-12-19,,Questionable
+2026-12-19T22:02:07Z,BE,Marquette,Nolan Minessale,4,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Colton Crowdis,5,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Ian Miletic,7,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Joshua Clark,8,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Damarius Owens,9,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Adrien Stevens,10,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Sananda Fru,11,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Royce Parham,13,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Caedin Hamilton,18,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Alex Egbuonu,21,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Ethan Johnston,33,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Michael Phillips,35,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Marquette,Braeden Brenn,42,Xavier,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Elijah Crawford,1,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Brady Muller,2,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Matt Hodge,3,Creighton,2026-12-19,,Out
+2026-12-19T22:02:07Z,BE,Villanova,Tyler Perkins,4,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Carter Fisk,5,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Adam Oumiddoch,7,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Darryl Simmons,8,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Abdou Samb,9,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Kwame Evans,10,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Wade Chiddick,14,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Nico Onyekwere,15,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Luigi Suigo,19,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Devin Royal,21,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Villanova,Jake Fiegen,22,Creighton,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Jasen Green,0,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Austin Swartz,1,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Wes Enis,2,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Brody Robinson,4,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Katrelle Harmon,5,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Kayden Edwards,7,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Trevon Carter-Givens,8,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Hudson Greer,10,Villanova,2026-12-19,,Questionable
+2026-12-19T22:02:07Z,BE,Creighton,Shane Thomas,12,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Jackson McAndrew,23,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,BJ Davis,24,Villanova,2026-12-19,,Questionable
+2026-12-19T22:02:07Z,BE,Creighton,Wesly Rosa,32,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Fredrick King,34,Villanova,2026-12-19,,Out
+2026-12-19T22:02:07Z,BE,Creighton,Isaac Traudt,41,Villanova,2026-12-19,,Available
+2026-12-19T22:02:07Z,BE,Creighton,Oswin Erhunmwunse,55,Villanova,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Ade Popoola,0,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Magoon Gwath,1,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Layden Blocker,2,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Nate Kasher,3,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Koree Cotton,4,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Noah Smith,5,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Jonas Johnson,6,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,G #7 Brandon Maclin,,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Andrew Jensen,8,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Noah Meeusen,9,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Kahmare Holmes,11,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Fabián Flores,15,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Wilson Jacques,16,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Théo Pierre-Justin,21,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Kruz McClure,22,St. John's,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,DePaul,Mason Lockett,23,St. John's,2026-12-19,,Out
+2026-12-20T00:51:01Z,BE,DePaul,Amsal Delalić,52,St. John's,2026-12-19,,Out
+2026-12-20T00:51:01Z,BE,St. John's,Babacar Sane,0,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Donnie Freeman,1,DePaul,2026-12-19,,Out
+2026-12-20T00:51:01Z,BE,St. John's,Fotis Konstantinidis,2,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Avery Brown,3,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Quinn Ellis,4,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Kyle Cuffe,5,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Casper Pohto,6,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Keyshawn Hall,7,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Zsombor Maronka,8,DePaul,2026-12-19,,Out
+2026-12-20T00:51:01Z,BE,St. John's,Ian Jackson,11,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Reed Bailey,13,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Ruben Prey,17,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Theo Edema,23,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Tounde Yessoufou,24,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Lazar Stojkovic,30,DePaul,2026-12-19,,Available
+2026-12-20T00:51:01Z,BE,St. John's,Lefteris Liotopoulos,31,DePaul,2026-12-19,,Available
+2026-12-21T07:56:34Z,MVC,Bradley,Noah Williams,0,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Dietrich Richardson,1,Northern Iowa,2026-12-20,Out,
+2026-12-21T07:56:34Z,MVC,Bradley,Kyle Grill,2,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Xander Alarie,3,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Ben Thornbrue,4,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Jackson Seastrunk,5,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Max Gaspa,6,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Dimitrije Pavlovic,8,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Timoty van der Knaap,10,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Gustavo Guimaraes,17,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Josh Ibukunoluwa,19,Northern Iowa,2026-12-20,Questionable,
+2026-12-21T07:56:34Z,MVC,Bradley,Trevon Payton,20,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Gus Rugaard,23,Northern Iowa,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Bradley,Race Kowalczyk,24,Northern Iowa,2026-12-20,Exempt,
+2026-12-21T07:56:34Z,MVC,Bradley,Georgi Gerganov,77,Northern Iowa,2026-12-20,Out,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Redek Born,0,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Greyson Uelmen,1,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Geon Hutchins,2,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Tate McCubbin,3,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Jaydon Kimbrough,5,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Jules Isebaert,7,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Carson Vis,8,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Levi Valdo,9,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Cade Courbat,15,Bradley,2026-12-20,Out,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Kyle Pock,22,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Jalen Wilson,24,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Isaiah Johnson-Arigu,31,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Will Gerdes,32,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Northern Iowa,Ian Smikle,35,Bradley,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Ethan Sage,0,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Matthew Zobrist,1,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Jack Smiley,2,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Isaiah West,3,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Aleksa Ristic,4,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Eoin Dillon,5,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Eli Brown,8,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Vincent Neugebauer,9,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Jabez Jenkins,10,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Kayden Fish,11,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Cooper Haynes,13,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Cooper Knowles,22,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Charlie Gersmehl,23,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Belmont,Graydon Lemke,33,Illinois State,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Noah Cleveland,0,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Deng Garang,1,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Isaac Ericksen,2,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Mason Klabo,3,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Leyton Wolf,4,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Demarion Burch,5,Belmont,2026-12-20,Out,
+2026-12-21T07:56:34Z,MVC,Illinois State,Malik Messina-Moore,9,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Johnny Kinziger,11,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Matthew Szafoni,12,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Ty Blake,13,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Nick Allen,15,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Zaxton King,24,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Jordan Williams,25,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Louie Semona,33,Belmont,2026-12-20,Available,
+2026-12-21T07:56:34Z,MVC,Illinois State,Chase Walker,35,Belmont,2026-12-20,Available,
+2026-12-21T22:32:25Z,MVC,Bradley,Noah Williams,0,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Dietrich Richardson,1,Northern Iowa,2026-12-21,,Out
+2026-12-21T22:32:25Z,MVC,Bradley,Kyle Grill,2,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Xander Alarie,3,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Ben Thornbrue,4,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Jackson Seastrunk,5,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Max Gaspa,6,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Dimitrije Pavlovic,8,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Timoty van der Knaap,10,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Gustavo Guimaraes,17,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Josh Ibukunoluwa,19,Northern Iowa,2026-12-21,,Game Time Decision
+2026-12-21T22:32:25Z,MVC,Bradley,Trevon Payton,20,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Gus Rugaard,23,Northern Iowa,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Bradley,Race Kowalczyk,24,Northern Iowa,2026-12-21,,Exempt
+2026-12-21T22:32:25Z,MVC,Bradley,Georgi Gerganov,77,Northern Iowa,2026-12-21,,Out
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Redek Born,0,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Greyson Uelmen,1,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Geon Hutchins,2,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Tate McCubbin,3,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Jaydon Kimbrough,5,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Jules Isebaert,7,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Carson Vis,8,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Levi Valdo,9,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Cade Courbat,15,Bradley,2026-12-21,,Out
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Kyle Pock,22,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Jalen Wilson,24,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Isaiah Johnson-Arigu,31,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Will Gerdes,32,Bradley,2026-12-21,,Available
+2026-12-21T22:32:25Z,MVC,Northern Iowa,Ian Smikle,35,Bradley,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Jeremiah Jackson,0,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Jalen Haynes,1,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Daniel Pauliukonis,4,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Pietro Ranieri,5,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Damien Mayo,10,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Luke Walsh,14,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Caden Hawkins,21,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Jaxson Fugate,23,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Luke Susko,24,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Donovan Hill,30,Drake,2026-12-21,Out,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Jaheem Webber,33,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Max Pikaar,35,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Ty Laur,50,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Southern Illinois,Brock McClure,88,Drake,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Dothan Ijadimbola,0,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Owen Larson,1,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Griffen Goodbary,2,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Dre Kindell,3,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Jon Carroll,4,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Justin Burns,6,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Gio Quiles,7,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Eli Shetlar,10,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,LJ Rush,11,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Mason Matulis,13,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Bryson Bahl,20,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Andrew Alia,21,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Drake,Miles Flemons,22,Southern Illinois,2026-12-21,Out,
+2026-12-22T03:33:17Z,MVC,Drake,Gabe Oldham,32,Southern Illinois,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Bryce Quinet,0,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Makuei Riek,1,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Rafayel Masumyan,3,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Luke Ellspermann,4,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Junior Kemm,5,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,David Nejezchleb,6,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Yannick Pinas,7,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Jake Genschaw,8,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Max Langenfeld,9,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,James Dyson-Merwe,13,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,AJ Casey,23,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Caden Symons,24,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Bryce Renn,32,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Aaron Gutman,33,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Evansville,Gustav Winther,96,Valparaiso,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Rajan Roberts,0,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Justus McNair,1,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Rakim Chaney,2,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Dylan Moles,3,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Bruno Alocen,4,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Camden Webster,5,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,JT Pettigrew,7,Evansville,2026-12-21,Questionable,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Justin Curry,10,Evansville,2026-12-21,Out,
+2026-12-22T03:33:17Z,MVC,Valparaiso,George Richardson,11,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Kai Yu,12,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Carter Hopoi,13,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Hudson Scroggins,14,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Kobe Walker,15,Evansville,2026-12-21,Questionable,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Terron Garrett,23,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Nick Lombardi,32,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Valparaiso,Sader Servilus,44,Evansville,2026-12-21,Available,
+2026-12-22T03:33:17Z,MVC,Belmont,Ethan Sage,0,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Matthew Zobrist,1,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Jack Smiley,2,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Isaiah West,3,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Aleksa Ristic,4,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Eoin Dillon,5,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Eli Brown,8,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Vincent Neugebauer,9,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Jabez Jenkins,10,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Kayden Fish,11,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Cooper Haynes,13,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Cooper Knowles,22,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Charlie Gersmehl,23,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Belmont,Graydon Lemke,33,Illinois State,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Noah Cleveland,0,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Deng Garang,1,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Isaac Ericksen,2,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Mason Klabo,3,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Leyton Wolf,4,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Demarion Burch,5,Belmont,2026-12-21,,Out
+2026-12-22T03:33:17Z,MVC,Illinois State,Malik Messina-Moore,9,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Johnny Kinziger,11,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Matthew Szafoni,12,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Ty Blake,13,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Nick Allen,15,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Zaxton King,24,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Jordan Williams,25,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Louie Semona,33,Belmont,2026-12-21,,Available
+2026-12-22T03:33:17Z,MVC,Illinois State,Chase Walker,35,Belmont,2026-12-21,,Available
+2026-12-22T20:48:23Z,BE,Providence,Ryan Sabol,2,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Javon Bardwell,3,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Clyde Walters,4,Villanova,2026-12-22,,Out
+2026-12-22T20:48:23Z,BE,Providence,G #5 Joseph Pinion,,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,John Jackson,6,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Arrinten Page,7,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Gavin Hightower,9,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Jacob Bannarbie,10,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Ryan Mela,11,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Leonardo Marangon,13,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Samson Aletan,20,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Miles Byrd,21,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Devin Vanterpool,22,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Malik Mack,24,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Providence,Elijah Saunders,45,Villanova,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Elijah Crawford,1,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Brady Muller,2,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Matt Hodge,3,Providence,2026-12-22,,Out
+2026-12-22T20:48:23Z,BE,Villanova,Tyler Perkins,4,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Carter Fisk,5,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Adam Oumiddoch,7,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Darryl Simmons,8,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Abdou Samb,9,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Kwame Evans,10,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Wade Chiddick,14,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Nico Onyekwere,15,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Luigi Suigo,19,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Devin Royal,21,Providence,2026-12-22,,Available
+2026-12-22T20:48:23Z,BE,Villanova,Jake Fiegen,22,Providence,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Jasen Green,0,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Austin Swartz,1,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Wes Enis,2,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Brody Robinson,4,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Katrelle Harmon,5,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Kayden Edwards,7,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Trevon Carter-Givens,8,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Hudson Greer,10,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Shane Thomas,12,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Jackson McAndrew,23,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,BJ Davis,24,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Wesly Rosa,32,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Fredrick King,34,Xavier,2026-12-22,,Out
+2026-12-23T00:48:47Z,BE,Creighton,Isaac Traudt,41,Xavier,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Creighton,Oswin Erhunmwunse,55,Xavier,2026-12-22,,Questionable
+2026-12-23T00:48:47Z,BE,Xavier,Gabriel Pozzato,0,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Mike Nwoko,1,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Kalek House,2,Creighton,2026-12-22,,Out
+2026-12-23T00:48:47Z,BE,Xavier,Tru Washington,3,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Filip Borovicanin,4,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Harrison Aligbe,6,Creighton,2026-12-22,,Out
+2026-12-23T00:48:47Z,BE,Xavier,Asher Elson,7,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Rolyns Aligbe,8,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Ruben Dominguez,9,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Chance Westry,11,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Braden Appelhans,12,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Kason Westphal,15,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Nikos Chitikoudis,16,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Gedeon Basson,17,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Henry Thole,20,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,BE,Xavier,Jovan Milicevic,24,Creighton,2026-12-22,,Questionable
+2026-12-23T00:48:47Z,BE,Xavier,Michael Wolf,25,Creighton,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Jeremiah Jackson,0,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Jalen Haynes,1,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Daniel Pauliukonis,4,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Pietro Ranieri,5,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Damien Mayo,10,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Luke Walsh,14,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Caden Hawkins,21,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Jaxson Fugate,23,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Luke Susko,24,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Donovan Hill,30,Drake,2026-12-22,,Out
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Jaheem Webber,33,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Max Pikaar,35,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Ty Laur,50,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Southern Illinois,Brock McClure,88,Drake,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Dothan Ijadimbola,0,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Owen Larson,1,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Griffen Goodbary,2,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Dre Kindell,3,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Jon Carroll,4,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Justin Burns,6,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Gio Quiles,7,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Eli Shetlar,10,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,LJ Rush,11,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Mason Matulis,13,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Bryson Bahl,20,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Andrew Alia,21,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Drake,Miles Flemons,22,Southern Illinois,2026-12-22,,Out
+2026-12-23T00:48:47Z,MVC,Drake,Gabe Oldham,32,Southern Illinois,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Bryce Quinet,0,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Makuei Riek,1,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Rafayel Masumyan,3,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Luke Ellspermann,4,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Junior Kemm,5,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,David Nejezchleb,6,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Yannick Pinas,7,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Jake Genschaw,8,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Max Langenfeld,9,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,James Dyson-Merwe,13,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,AJ Casey,23,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Caden Symons,24,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Bryce Renn,32,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Aaron Gutman,33,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Evansville,Gustav Winther,96,Valparaiso,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Rajan Roberts,0,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Justus McNair,1,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Rakim Chaney,2,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Dylan Moles,3,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Bruno Alocen,4,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Camden Webster,5,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,JT Pettigrew,7,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Justin Curry,10,Evansville,2026-12-22,,Out
+2026-12-23T00:48:47Z,MVC,Valparaiso,George Richardson,11,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Kai Yu,12,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Carter Hopoi,13,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Hudson Scroggins,14,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Kobe Walker,15,Evansville,2026-12-22,,Game Time Decision
+2026-12-23T00:48:47Z,MVC,Valparaiso,Terron Garrett,23,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Nick Lombardi,32,Evansville,2026-12-22,,Available
+2026-12-23T00:48:47Z,MVC,Valparaiso,Sader Servilus,44,Evansville,2026-12-22,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Athan Olivier,1,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Justin Caldwell,2,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Vince Iwuchukwu,3,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Caleb Williams,4,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Vyctorius Miller,5,UConn,2026-12-23,,Out
+2026-12-23T20:36:43Z,BE,Georgetown,Josiah Parker,7,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Mason Moses,8,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Elmarko Jackson,9,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Chol Machot,11,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Seal Diouf,14,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Jaland Lowe,15,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Gabriel Landeira,22,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Pedro Pastre,25,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Michael Van Raaphorst,30,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Georgetown,Kayvaun Mulready,45,UConn,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Junior County,0,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Solo Ball,1,Georgetown,2026-12-23,,Out
+2026-12-23T20:36:43Z,BE,UConn,Colben Landrew,3,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Nik Khamenia,4,Georgetown,2026-12-23,,Out
+2026-12-23T20:36:43Z,BE,UConn,Silas Demary,5,Georgetown,2026-12-23,,Out
+2026-12-23T20:36:43Z,BE,UConn,Jaye Nash,7,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Na'jai Hines,9,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Jacob Ross,13,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Egor Amosov,17,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Oskar Giltay,18,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Nils Machowski,21,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Jayden Ross,23,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Braylon Mullins,24,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Elmir Džafic,29,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,UConn,Isaiah Shaw,33,Georgetown,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Nigel James,0,Butler,2026-12-23,,Out
+2026-12-23T20:36:43Z,BE,Marquette,Nash Walker,1,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Colin Porter,2,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Nolan Minessale,4,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Colton Crowdis,5,Butler,2026-12-23,,Out
+2026-12-23T20:36:43Z,BE,Marquette,Ian Miletic,7,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Joshua Clark,8,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Damarius Owens,9,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Adrien Stevens,10,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Sananda Fru,11,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Royce Parham,13,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Caedin Hamilton,18,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Alex Egbuonu,21,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Ethan Johnston,33,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Michael Phillips,35,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Marquette,Braeden Brenn,42,Butler,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Herly Brutus,0,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Jalen Jackson,1,Marquette,2026-12-23,,Questionable
+2026-12-23T20:36:43Z,BE,Butler,Jordan Ellerbee,2,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Ethan McComb,3,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Baron Walker,4,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Christian Moore,5,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Samis Calderon,6,Marquette,2026-12-23,,Questionable
+2026-12-23T20:36:43Z,BE,Butler,Eduardo Klafke,8,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Marko Maric,11,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Samu Adler,12,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Drayton Jones,13,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Asim Djulovic,33,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Bryson Cardinal,35,Marquette,2026-12-23,,Available
+2026-12-23T20:36:43Z,BE,Butler,Kevin Ndzie,39,Marquette,2026-12-23,,Questionable
+2026-12-23T20:36:43Z,BE,Butler,Treyson Anderson,44,Marquette,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Babacar Sane,0,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Donnie Freeman,1,Seton Hall,2026-12-23,,Out
+2026-12-24T00:55:39Z,BE,St. John's,Fotis Konstantinidis,2,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Avery Brown,3,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Quinn Ellis,4,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Kyle Cuffe,5,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Casper Pohto,6,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Keyshawn Hall,7,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Zsombor Maronka,8,Seton Hall,2026-12-23,,Out
+2026-12-24T00:55:39Z,BE,St. John's,Ian Jackson,11,Seton Hall,2026-12-23,,Out
+2026-12-24T00:55:39Z,BE,St. John's,Reed Bailey,13,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Ruben Prey,17,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Theo Edema,23,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Tounde Yessoufou,24,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Lazar Stojkovic,30,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,St. John's,Lefteris Liotopoulos,31,Seton Hall,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Del Jones,0,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Trey Parker,1,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Kareem Thomas,2,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Simeon Wilcher,4,St. John's,2026-12-23,,Out
+2026-12-24T00:55:39Z,BE,Seton Hall,Rodney Brown,6,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Darien Moore,7,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Terry Copeland,9,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Theo Airhienbuwa,14,St. John's,2026-12-23,,Out
+2026-12-24T00:55:39Z,BE,Seton Hall,Mayar Wol,15,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Mihailo Petrovic,17,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Elijah Fisher,21,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Devin Williams,22,St. John's,2026-12-23,,Questionable
+2026-12-24T00:55:39Z,BE,Seton Hall,Roddie Anderson,23,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Ilay Dolinski,26,St. John's,2026-12-23,,Available
+2026-12-24T00:55:39Z,BE,Seton Hall,Abdulai Fanta Kabba,77,St. John's,2026-12-23,,Available
